@@ -1,6 +1,6 @@
 # KolayKod – Çocuklar İçin Online Kodlama Akademisi
 
-Kocaeli Üniversitesi Teknoloji Fakültesi, Bilişim Sistemleri Mühendisliği bölümündeki **TBL303 Web Tasarımı** dersi için hazırladığım dönem projesi. 7–15 yaş arası çocuklara online kodlama eğitimi veren kurgusal bir akademinin web sitesi ve yönetim paneli.
+7–15 yaş arası çocuklara online kodlama eğitimi veren kurgusal bir akademinin web sitesi ve yönetim paneli.
 
 **Canlı demo:** https://kolaykod.netlify.app
 
@@ -8,7 +8,9 @@ Kocaeli Üniversitesi Teknoloji Fakültesi, Bilişim Sistemleri Mühendisliği b
 
 ## Projenin amacı
 
-Derste bizden hazır bir şablonu seçip bir firmaya göre baştan sona uyarlamamız istendi. Ben çocuklar için kodlama eğitimi veren bir akademi senaryosunu seçtim. Şablonda sadece ön yüz vardı; yönetim paneli, istatistik sayfası, kayıt ve iletişim formları gibi kısımları projeye ben ekledim.
+Bu projeyi, uçtan uca bir kurumsal web sitesinin ön yüzünü geliştirebildiğimi göstermek için hazırladım. Hazır bir Bootstrap şablonundan yola çıkarak siteyi baştan sona bir eğitim markasına göre uyarladım: renkler, tipografi, içerik ve sayfa yapısı tamamen yeniden düzenlendi.
+
+Şablonda yalnızca birkaç tanıtım sayfası vardı. Yönetim paneli, istatistik sayfası, kurs filtreleme, kayıt ve iletişim formları, duyuru sistemi gibi bölümleri projeye kendim ekledim. Amacım responsive tasarım, kullanıcı deneyimi, form doğrulama, veri görselleştirme ve JavaScript ile dinamik içerik yönetimi konularındaki becerilerimi tek bir projede göstermekti.
 
 ## Sayfalar
 
