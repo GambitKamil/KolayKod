@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>İstatistikler | KolayKod Yönetim Paneli</title>
+  <script>
+    // Oturum kontrolü: giriş yapılmadıysa giriş sayfasına yönlendir
+    if (sessionStorage.getItem("kk_admin") !== "1") location.replace("giris.html");
+  </script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <link href="css/admin.css" rel="stylesheet" /> <link rel="icon" type="image/svg+xml" href="../img/favicon.svg" />
+</head>
+<body class="admin">
+  <!-- Kenar Menü Start -->
+  <aside class="admin-sidebar">
+    <a href="index.html" class="admin-logo">
+      <i class="fa fa-code"></i>
+      <span>KolayKod<small>YÖNETİM PANELİ</small></span>
+    </a>
+    <ul class="admin-menu">
+<li class="menu-baslik">Genel</li>
+<li><a href="index.html"><i class="fa fa-tachometer-alt"></i>Gösterge Paneli</a></li>
+<li class="menu-baslik">İçerik Yönetimi</li>
+<li><a href="slider.html"><i class="fa fa-images"></i>Slider Yönetimi</a></li>
+<li><a href="kurslar.html"><i class="fa fa-laptop-code"></i>Kurslar</a></li>
+<li><a href="duyurular.html"><i class="fa fa-bullhorn"></i>Duyurular</a></li>
+<li><a href="sayfalar.html"><i class="fa fa-file-alt"></i>Sayfa İçerikleri</a></li>
+<li><a href="istatistik.html"><i class="fa fa-chart-bar"></i>İstatistikler</a></li>
+<li class="menu-baslik">Gelen Kutusu</li>
+<li><a href="mesajlar.html"><i class="fa fa-envelope"></i>Mesajlar<span class="badge badge-pill badge-warning" id="rozetMesaj" style="display:none"></span></a></li>
+<li><a href="basvurular.html"><i class="fa fa-user-plus"></i>Başvurular<span class="badge badge-pill badge-warning" id="rozetBasvuru" style="display:none"></span></a></li>
+<li class="menu-baslik">Sistem</li>
+<li><a href="ayarlar.html"><i class="fa fa-cog"></i>Site Ayarları</a></li>
+    </ul>
+  </aside>
+  <div class="admin-perde"></div>
+  <!-- Kenar Menü End -->
+
+  <div class="admin-main">
+    <!-- Üst Bar Start -->
+    <header class="admin-topbar">
+      <div class="d-flex align-items-center">
+        <button class="menu-ac" aria-label="Menüyü aç"><i class="fa fa-bars"></i></button>
+        <h4>İstatistikler</h4>
+      </div>
+      <div class="d-flex align-items-center">
+        <a href="../index.html" target="_blank" class="btn btn-light btn-sm mr-3 d-none d-sm-inline-block"><i class="fa fa-external-link-alt mr-1"></i> Siteyi Görüntüle</a>
+        <div class="dropdown">
+          <a href="#" class="admin-kullanici dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <span class="avatar"><i class="fa fa-user"></i></span><span id="adminAdi">Admin</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right">
+            <a class="dropdown-item" href="ayarlar.html"><i class="fa fa-cog mr-2"></i>Ayarlar</a>
+            <a class="dropdown-item" href="../index.html" target="_blank"><i class="fa fa-globe mr-2"></i>Siteye Git</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item text-danger cikis-btn" href="#"><i class="fa fa-sign-out-alt mr-2"></i>Çıkış Yap</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Üst Bar End -->
+
+    <main class="admin-icerik">
+      <div class="admin-not mb-4"><i class="fa fa-info-circle text-primary mr-2"></i>Rakamlarla KolayKod sayfasındaki grafiklerin verilerini buradan düzenleyin. Etiketleri ve değerleri virgülle ayırarak yazın; etiket ve değer sayısı eşit olmalıdır. Grafikler yazdıkça önizlenir, kaydettiğinizde sitedeki grafikler de güncellenir.</div>
+      <div class="d-flex flex-wrap mb-4">
+        <button class="btn btn-primary px-4 mr-2 mb-2" id="istKaydet"><i class="fa fa-save mr-1"></i> Tümünü Kaydet</button>
+        <button class="btn btn-light px-4 mr-2 mb-2" id="istSifirla">Varsayılana Dön</button>
+        <a class="btn btn-outline-primary px-4 mb-2" href="../rakamlarla.html" target="_blank"><i class="fa fa-external-link-alt mr-1"></i> Sitede Gör</a>
+      </div>
+      <div class="row" id="istKartlar"></div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/veriler.js"></script>
+  <script src="js/admin.js"></script>
+  <script>
+    var GRAFIKLER = [
+      { anahtar: "yillar", baslik: "Yıllara Göre Öğrenci Sayısı", tip: "bar" },
+      { anahtar: "kurslar", baslik: "Kurslara Göre Dağılım", tip: "doughnut" },
+      { anahtar: "bolgeler", baslik: "Bölgelere Göre Öğrenci", tip: "bar" },
+      { anahtar: "aylik", baslik: "2026 Aylık Aktif Öğrenci", tip: "line" },
+      { anahtar: "yas", baslik: "Yaş Gruplarına Göre", tip: "pie" },
+      { anahtar: "cinsiyet", baslik: "Kız / Erkek Oranı", tip: "doughnut" },
+      { anahtar: "memnuniyet", baslik: "Veli Memnuniyeti (0–5)", tip: "radar" }
+    ];
+    var PALET = ["#17a2b8", "#ffc107", "#6f42c1", "#28a745", "#ff6b6b", "#20c997", "#00394f"];
+    var veri = KK.oku("kk_istatistik", VARSAYILAN_ISTATISTIK);
+    var grafikNesne = {};
+    Chart.defaults.font.family = "'Nunito', sans-serif";
+    Chart.defaults.maintainAspectRatio = false;
+
+    function kartlariCiz() {
+      var h = "";
+      GRAFIKLER.forEach(function (g) {
+        h += '<div class="col-lg-6 mb-4"><div class="admin-kart"><h5>' + g.baslik + "</h5>" +
+          '<div class="form-group"><label for="e_' + g.anahtar + '">Etiketler</label><input class="form-control ist-girdi" id="e_' + g.anahtar + '" data-g="' + g.anahtar + '"></div>' +
+          '<div class="form-group"><label for="d_' + g.anahtar + '">Değerler</label><input class="form-control ist-girdi" id="d_' + g.anahtar + '" data-g="' + g.anahtar + '"><div class="invalid-feedback" id="h_' + g.anahtar + '"></div></div>' +
+          '<div class="mini-grafik"><canvas id="c_' + g.anahtar + '"></canvas></div></div></div>';
+      });
+      $("#istKartlar").html(h);
+      GRAFIKLER.forEach(function (g) {
+        $("#e_" + g.anahtar).val(veri[g.anahtar].etiket.join(", "));
+        $("#d_" + g.anahtar).val(veri[g.anahtar].deger.join(", "));
+        grafikCiz(g);
+      });
+    }
+
+    function oku(g) {
+      var etiket = $("#e_" + g.anahtar).val().split(",").map(function (x) { return $.trim(x); }).filter(Boolean);
+      var degerMetin = $("#d_" + g.anahtar).val().split(",").map(function (x) { return $.trim(x); }).filter(Boolean);
+      var deger = degerMetin.map(function (x) { return Number(x.replace(/\s/g, "")); });
+      var hata = "";
+      if (deger.some(isNaN)) hata = "Değerler yalnızca sayı olmalıdır.";
+      else if (etiket.length !== deger.length) hata = "Etiket (" + etiket.length + ") ve değer (" + deger.length + ") sayısı eşit değil.";
+      $("#d_" + g.anahtar).toggleClass("is-invalid", !!hata);
+      $("#h_" + g.anahtar).text(hata);
+      return { etiket: etiket, deger: deger, hata: hata };
+    }
+
+    function grafikCiz(g) {
+      var v = oku(g);
+      if (grafikNesne[g.anahtar]) grafikNesne[g.anahtar].destroy();
+      if (v.hata) return;
+      var tekRenk = g.tip === "bar" || g.tip === "line" || g.tip === "radar";
+      grafikNesne[g.anahtar] = new Chart(document.getElementById("c_" + g.anahtar), {
+        type: g.tip,
+        data: { labels: v.etiket, datasets: [{ data: v.deger, label: g.baslik, backgroundColor: tekRenk ? "rgba(23,162,184,0.6)" : PALET, borderColor: "#17a2b8", fill: g.tip === "line", tension: 0.35 }] },
+        options: { plugins: { legend: { display: !tekRenk, position: "right" } }, indexAxis: g.anahtar === "bolgeler" ? "y" : "x", scales: g.tip === "radar" ? { r: { min: 0, max: 5 } } : undefined }
+      });
+    }
+
+    $("#istKartlar").on("input", ".ist-girdi", function () {
+      var anahtar = $(this).data("g");
+      grafikCiz(GRAFIKLER.filter(function (g) { return g.anahtar === anahtar; })[0]);
+    });
+
+    $("#istKaydet").on("click", function () {
+      var yeni = {};
+      var hataVar = false;
+      GRAFIKLER.forEach(function (g) {
+        var v = oku(g);
+        if (v.hata) hataVar = true;
+        yeni[g.anahtar] = { etiket: v.etiket, deger: v.deger };
+      });
+      if (hataVar) { KK.bildir("Hatalı alanları düzeltin.", "danger"); return; }
+      veri = yeni;
+      KK.yaz("kk_istatistik", veri);
+      KK.bildir("İstatistikler kaydedildi. Sitedeki grafikler güncellendi.");
+    });
+
+    $("#istSifirla").on("click", function () {
+      KK.onay("Tüm grafik verileri varsayılana dönsün mü?", function () {
+        veri = JSON.parse(JSON.stringify(VARSAYILAN_ISTATISTIK));
+        localStorage.removeItem("kk_istatistik");
+        kartlariCiz();
+        KK.bildir("Varsayılan veriler yüklendi.");
+      });
+    });
+
+    kartlariCiz();
+  </script>
+</body>
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Kurslarımız | KolayKod</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="çocuklar için kodlama, online kodlama kursu, Scratch, Python, robotik, yapay zeka" name="keywords" />
+    <meta content="KolayKod: 7–15 yaş arası çocuklar için Scratch, Python, Robotik ve Yapay Zeka alanlarında canlı online kodlama kursları." name="description" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" /> <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" /> <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-light position-relative shadow">
+      <nav
+        class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0 px-lg-5"
+      >
+        <a
+          href="index.html"
+          class="navbar-brand font-weight-bold text-secondary"
+          style="font-size: 50px"
+        >
+          <i class="fa fa-code"></i>
+          <span class="text-primary">KolayKod</span>
+        </a>
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-toggle="collapse"
+          data-target="#navbarCollapse"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navbarCollapse"
+        >
+          <div class="navbar-nav font-weight-bold mx-auto py-0">
+            <a href="index.html" class="nav-item nav-link ">Ana Sayfa</a>
+            <a href="hakkimizda.html" class="nav-item nav-link">Hakkımızda</a>
+            <a href="misyon-vizyon.html" class="nav-item nav-link">Misyon-Vizyon</a>
+            <div class="nav-item dropdown">
+              <a
+                href="kurslarimiz.html"
+                class="nav-link dropdown-toggle active"
+                data-toggle="dropdown" 
+                >Kurslarımız</a
+              >
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="kurslarimiz.html" class="dropdown-item font-weight-bold">Tüm Kurslar</a>
+                <div class="dropdown-divider"></div>
+                <a href="kurs-scratch.html" class="dropdown-item">Scratch ile Kodlama</a>
+                <a href="kurs-python.html" class="dropdown-item">Python Programlama</a>
+                <a href="kurs-robotik.html" class="dropdown-item">Robotik Kodlama</a>
+              </div>
+            </div>
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                >Birimlerimiz</a
+              >
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="birim-egitim.html" class="dropdown-item">Eğitim Birimi</a>
+                <a href="birim-mufredat.html" class="dropdown-item">Müfredat Birimi</a>
+                <a href="birim-destek.html" class="dropdown-item">Veli & Öğrenci Destek</a>
+              </div>
+            </div>
+            <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+            <a href="rakamlarla.html" class="nav-item nav-link">Rakamlarla</a>
+            <a href="iletisim.html" class="nav-item nav-link">İletişim</a>
+          </div>
+          <a href="kayit.html" class="btn btn-primary px-4">Kayıt Ol</a>
+        </div>
+      </nav>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-primary mb-5">
+      <div
+        class="d-flex flex-column align-items-center justify-content-center"
+        style="min-height: 400px"
+      >
+        <h3 class="display-3 font-weight-bold text-white">Kurslarımız</h3>
+        <div class="d-inline-flex text-white">
+          <p class="m-0"><a class="text-white" href="index.html">Ana Sayfa</a></p>
+          <p class="m-0 px-2">/</p>
+          <p class="m-0">Kurslarımız</p>
+        </div>
+      </div>
+    </div>
+    <!-- Header End -->
+ <!-- Kurslar Start -->
+    <div class="container-fluid pt-5">
+      <div class="container">
+        <div class="text-center pb-2">
+          <p class="section-title px-5"><span class="px-2">Tüm Kurslar</span></p>
+          <h1 class="mb-3">Çocuğunuza Uygun Kursu Bulun</h1>
+          <p class="text-muted mb-4">Kategoriye göre filtreleyin veya çocuğunuzun yaşını seçerek ona uygun kursları görün.</p>
+        </div>
+
+        <!-- Filtreler -->
+        <div class="d-flex flex-wrap justify-content-center align-items-center mb-5 kurs-filtre">
+          <button class="btn btn-outline-primary btn-sm m-1 active" data-kategori="hepsi">Tümü</button>
+          <button class="btn btn-outline-primary btn-sm m-1" data-kategori="blok">Blok Tabanlı</button>
+          <button class="btn btn-outline-primary btn-sm m-1" data-kategori="metin">Metin Tabanlı</button>
+          <button class="btn btn-outline-primary btn-sm m-1" data-kategori="robotik">Robotik & Yapay Zeka</button>
+          <select class="custom-select custom-select-sm m-1" id="yasFiltre" style="width: auto" aria-label="Çocuğunuzun yaşı">
+            <option value="">Çocuğunuzun yaşı</option>
+            <option>7</option><option>8</option><option>9</option><option>10</option><option>11</option>
+            <option>12</option><option>13</option><option>14</option><option>15</option>
+          </select>
+        </div>
+
+        <div class="row justify-content-center" id="kursListe">
+          <!-- Kurs 1 -->
+          <div class="col-lg-4 col-md-6 mb-5 kurs-kutu" data-kategori="blok" data-yas-min="7" data-yas-max="10">
+            <div class="card border-0 bg-light shadow-sm pb-2 h-100 kurs-kart">
+              <img class="card-img-top mb-2" src="img/slide-1.jpg" alt="Scratch ile Kodlama" style="height: 220px; object-fit: cover" />
+              <div class="card-body text-center">
+                <span class="badge badge-kampanya mb-2">Blok Tabanlı Kodlama</span>
+                <h4 class="card-title">Scratch ile Kodlama</h4>
+                <p class="card-text">Renkli kod bloklarıyla oyun, animasyon ve interaktif hikâyeler tasarla.</p>
+              </div>
+              <div class="card-footer bg-transparent py-4 px-5">
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Yaş</strong></div><div class="col-6 py-1">7–10 yaş</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Süre</strong></div><div class="col-6 py-1">8 hafta</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Ders</strong></div><div class="col-6 py-1">16 ders</div></div>
+                <div class="row"><div class="col-6 py-1 text-right border-right"><strong>Ücret</strong></div><div class="col-6 py-1"><del class="text-muted small">₺3.200</del> ₺2.400</div></div>
+              </div>
+              <div class="text-center mb-4">
+                <a href="kurs-scratch.html" class="btn btn-primary px-4 mr-1">Kursu İncele</a>
+                <a href="kayit.html?kurs=scratch" class="btn btn-outline-primary px-4">Kayıt Ol</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kurs 2 -->
+          <div class="col-lg-4 col-md-6 mb-5 kurs-kutu" data-kategori="metin" data-yas-min="11" data-yas-max="15">
+            <div class="card border-0 bg-light shadow-sm pb-2 h-100 kurs-kart">
+              <img class="card-img-top mb-2" src="img/slide-2.jpg" alt="Python Programlama" style="height: 220px; object-fit: cover" />
+              <div class="card-body text-center">
+                <span class="badge badge-duyuru mb-2">Metin Tabanlı Kodlama</span>
+                <h4 class="card-title">Python Programlama</h4>
+                <p class="card-text">Gerçek kod yaz: hesap makinesi, oyunlar, quiz ve sohbet botu geliştir.</p>
+              </div>
+              <div class="card-footer bg-transparent py-4 px-5">
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Yaş</strong></div><div class="col-6 py-1">11–15 yaş</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Süre</strong></div><div class="col-6 py-1">12 hafta</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Ders</strong></div><div class="col-6 py-1">24 ders</div></div>
+                <div class="row"><div class="col-6 py-1 text-right border-right"><strong>Ücret</strong></div><div class="col-6 py-1"><del class="text-muted small">₺4.800</del> ₺3.600</div></div>
+              </div>
+              <div class="text-center mb-4">
+                <a href="kurs-python.html" class="btn btn-primary px-4 mr-1">Kursu İncele</a>
+                <a href="kayit.html?kurs=python" class="btn btn-outline-primary px-4">Kayıt Ol</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kurs 3 -->
+          <div class="col-lg-4 col-md-6 mb-5 kurs-kutu" data-kategori="robotik" data-yas-min="9" data-yas-max="14">
+            <div class="card border-0 bg-light shadow-sm pb-2 h-100 kurs-kart">
+              <img class="card-img-top mb-2" src="img/slide-3.jpg" alt="Robotik Kodlama" style="height: 220px; object-fit: cover" />
+              <div class="card-body text-center">
+                <span class="badge badge-etkinlik mb-2">Robotik & Yapay Zeka</span>
+                <h4 class="card-title">Robotik Kodlama</h4>
+                <p class="card-text">Sanal devrelerde robot tasarla; LED, motor ve sensörleri kodla yönet.</p>
+              </div>
+              <div class="card-footer bg-transparent py-4 px-5">
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Yaş</strong></div><div class="col-6 py-1">9–14 yaş</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Süre</strong></div><div class="col-6 py-1">10 hafta</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Ders</strong></div><div class="col-6 py-1">20 ders</div></div>
+                <div class="row"><div class="col-6 py-1 text-right border-right"><strong>Ücret</strong></div><div class="col-6 py-1"><del class="text-muted small">₺4.000</del> ₺3.000</div></div>
+              </div>
+              <div class="text-center mb-4">
+                <a href="kurs-robotik.html" class="btn btn-primary px-4 mr-1">Kursu İncele</a>
+                <a href="kayit.html?kurs=robotik" class="btn btn-outline-primary px-4">Kayıt Ol</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kurs 4: Yakında -->
+          <div class="col-lg-4 col-md-6 mb-5 kurs-kutu" data-kategori="robotik" data-yas-min="10" data-yas-max="15">
+            <div class="card border-0 bg-light shadow-sm pb-2 h-100 kurs-kart position-relative">
+              <span class="yakinda-etiket">Yakında</span>
+              <img class="card-img-top mb-2" src="img/duyuru-5.jpg" alt="Yapay Zeka Dedektifleri" style="height: 220px; object-fit: cover" />
+              <div class="card-body text-center">
+                <span class="badge badge-etkinlik mb-2">Robotik & Yapay Zeka</span>
+                <h4 class="card-title">Yapay Zeka Dedektifleri</h4>
+                <p class="card-text">Yapay zeka nasıl öğrenir? Görüntü tanıma ve sohbet botlarını keşfet.</p>
+              </div>
+              <div class="card-footer bg-transparent py-4 px-5">
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Yaş</strong></div><div class="col-6 py-1">10–15 yaş</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Süre</strong></div><div class="col-6 py-1">8 hafta</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Başlangıç</strong></div><div class="col-6 py-1">12 Ocak 2027</div></div>
+                <div class="row"><div class="col-6 py-1 text-right border-right"><strong>Ücret</strong></div><div class="col-6 py-1">Yakında</div></div>
+              </div>
+              <div class="text-center mb-4">
+                <a href="duyurular.html" class="btn btn-primary px-4">Duyuruyu Oku</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="kursYok" class="text-center text-muted py-5 d-none">
+          <i class="fa fa-search fa-2x mb-3"></i>
+          <p class="m-0">Bu yaşa uygun kurs bulunamadı. <a href="iletisim.html">Bize yazın</a>, size en uygun programı birlikte belirleyelim.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Kurslar End -->
+
+    <!-- Karşılaştırma Start -->
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="text-center pb-2">
+          <p class="section-title px-5"><span class="px-2">Karşılaştırma</span></p>
+          <h1 class="mb-4">Kursları Karşılaştırın</h1>
+        </div>
+        <div class="table-responsive shadow-sm rounded">
+          <table class="table table-hover bg-white mb-0 kurs-tablo">
+            <thead>
+              <tr>
+                <th scope="col">Özellik</th>
+                <th scope="col">Scratch ile Kodlama</th>
+                <th scope="col">Python Programlama</th>
+                <th scope="col">Robotik Kodlama</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Yaş Grubu</th><td>7–10</td><td>11–15</td><td>9–14</td></tr>
+              <tr><th scope="row">Süre</th><td>8 hafta</td><td>12 hafta</td><td>10 hafta</td></tr>
+              <tr><th scope="row">Ders Sayısı</th><td>16</td><td>24</td><td>20</td></tr>
+              <tr><th scope="row">Seviye</th><td>Başlangıç</td><td>Başlangıç–Orta</td><td>Başlangıç</td></tr>
+              <tr><th scope="row">Ön Bilgi Gerekir mi?</th><td><i class="fa fa-times text-danger"></i> Hayır</td><td><i class="fa fa-check text-success"></i> Temel bilgisayar</td><td><i class="fa fa-times text-danger"></i> Hayır</td></tr>
+              <tr><th scope="row">Ek Malzeme</th><td>Yok</td><td>Yok</td><td>Yok (simülasyon)</td></tr>
+              <tr><th scope="row">Sertifika</th><td><i class="fa fa-check text-success"></i></td><td><i class="fa fa-check text-success"></i></td><td><i class="fa fa-check text-success"></i></td></tr>
+              <tr><th scope="row">Kampanyalı Ücret</th><td><strong>₺2.400</strong></td><td><strong>₺3.600</strong></td><td><strong>₺3.000</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <!-- Karşılaştırma End -->
+
+    <!-- Deneme Dersi Start -->
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7 mb-5 mb-lg-0">
+            <p class="section-title pr-5"><span class="pr-2">Karar Veremediniz mi?</span></p>
+            <h1 class="mb-4">Önce Ücretsiz Deneme Dersine Katılın</h1>
+            <p>Hangi kursun çocuğunuza uygun olduğundan emin değilseniz, 45 dakikalık ücretsiz deneme dersinde eğitmenimiz çocuğunuzun seviyesini belirlesin ve size en uygun kursu önersin.</p>
+            <ul class="list-inline m-0">
+              <li class="py-2"><i class="fa fa-check text-success mr-3"></i>Tamamen ücretsiz, hiçbir yükümlülük yok</li>
+              <li class="py-2"><i class="fa fa-check text-success mr-3"></i>Size uygun gün ve saatte</li>
+              <li class="py-2"><i class="fa fa-check text-success mr-3"></i>Ders sonunda seviye değerlendirmesi</li>
+            </ul>
+          </div>
+          <div class="col-lg-5">
+            <div class="card border-0">
+              <div class="card-header bg-secondary text-center p-4">
+                <h1 class="text-white m-0">Yerini Ayırt</h1>
+              </div>
+              <div class="card-body rounded-bottom bg-primary p-5">
+                <form action="kayit.html" method="get">
+                  <input type="hidden" name="tur" value="deneme" />
+                  <div class="form-group">
+                    <label for="denemeKurs" class="text-white font-weight-bold">Hangi kursu denemek istersiniz?</label>
+                    <select class="custom-select border-0 px-4" style="height: 47px" id="denemeKurs" name="kurs" required>
+                      <option value="">Kurs seçiniz</option>
+                      <option value="scratch">Scratch ile Kodlama (7–10 yaş)</option>
+                      <option value="python">Python Programlama (11–15 yaş)</option>
+                      <option value="robotik">Robotik Kodlama (9–14 yaş)</option>
+                    </select>
+                  </div>
+                  <button class="btn btn-secondary btn-block border-0 py-3" type="submit">Deneme Dersi Ayırt</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer Start -->
+    <div
+      class="container-fluid bg-secondary text-white mt-5 py-5 px-sm-3 px-md-5 site-footer"
+    >
+      <div class="row pt-5">
+        <div class="col-lg-3 col-md-6 mb-5">
+          <a
+            href="index.html"
+            class="navbar-brand font-weight-bold text-primary m-0 mb-4 p-0"
+            style="font-size: 40px; line-height: 40px"
+          >
+            <i class="fa fa-code"></i>
+            <span class="text-white">KolayKod</span>
+          </a>
+          <p>
+            7–15 yaş arası çocuklar için online kodlama akademisi. Scratch'ten Python'a, robotikten yapay zekaya kadar eğlenceli ve proje tabanlı dersler.
+          </p>
+          <div class="d-flex justify-content-start mt-4">
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.youtube.com/"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.facebook.com/"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.linkedin.com/"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://instagram.com/"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">İletişim</h3>
+          <div class="d-flex">
+            <h4 class="fa fa-map-marker-alt text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Adres</h5>
+              <p> Ayzma mahallesi, Kocaeli/İzmit</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <h4 class="fa fa-envelope text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">E-posta</h5>
+              <p>21kamilov.magomedkamil@gmail.com</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <h4 class="fa fa-phone-alt text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Telefon</h5>
+              <p>+90 123 4567892</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Hızlı Bağlantılar</h3>
+          <div class="d-flex flex-column justify-content-start">
+            <a class="text-white mb-2" href="index.html"
+              ><i class="fa fa-angle-right mr-2"></i>Ana Sayfa</a
+            >
+            <a class="text-white mb-2" href="hakkimizda.html"
+              ><i class="fa fa-angle-right mr-2"></i>Hakkımızda</a
+            >
+            <a class="text-white mb-2" href="misyon-vizyon.html"
+              ><i class="fa fa-angle-right mr-2"></i>Misyon-Vizyon</a
+            >
+            <a class="text-white mb-2" href="kurslarimiz.html"
+              ><i class="fa fa-angle-right mr-2"></i>Kurslarımız</a
+            >
+            <a class="text-white mb-2" href="duyurular.html"
+              ><i class="fa fa-angle-right mr-2"></i>Duyurular</a
+            >
+            <a class="text-white mb-2" href="rakamlarla.html"
+              ><i class="fa fa-angle-right mr-2"></i>Rakamlarla</a
+            >
+            <a class="text-white mb-2" href="iletisim.html"
+              ><i class="fa fa-angle-right mr-2"></i>İletişim</a>
+              <a class="text-white" href="admin/giris.html"
+              ><i class="fa fa-angle-right mr-2"></i>Yönetim Paneli</a>
+          </div>
+        </div>
+       <div class="col-lg-3 col-md-6 mb-5">
+  <div class="d-flex align-items-center mb-4">
+    <img
+      src="img/kou-logo.png"
+      alt="Kocaeli Üniversitesi logosu"
+      class="kou-logo mr-3"
+    />
+    <h3 class="text-primary m-0">Tasarımcı</h3>
+  </div>
+
+  <h5 class="text-white mb-1">Magomedkamil Kamilov</h5>
+  <p>Öğrenci No: 231307124</p>
+
+  <h5 class="text-white mb-1">Kocaeli Üniversitesi</h5>
+  <p>Teknoloji Fakültesi<br />Bilişim Sistemleri Mühendisliği</p>
+
+  <h5 class="text-white mb-1">TBL303 Web Tasarımı</h5>
+  <p class="m-0">2026–2027 Güz Dönemi Projesi</p>
+</div>
+  </div>
+      <div
+        class="container-fluid pt-5"
+        style="border-top: 1px solid rgba(23, 162, 184, 0.2) ;"
+      >
+        <p class="m-0 text-center text-white">
+          &copy;
+          <a class="text-primary font-weight-bold" href="index.html">KolayKod</a>.
+          Tüm hakları saklıdır.
+
+          <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+          Designed by
+          <a class="text-primary font-weight-bold" href="https://htmlcodex.com"
+            >HTML Codex</a
+          >
+          <br />Distributed By:
+          <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+        </p>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary p-3 back-to-top"
+      ><i class="fa fa-angle-double-up"></i
+    ></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Contact Javascript File -->
+     
+     
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+  // Kurs filtresi: kategori + yaş
+  var seciliKategori = "hepsi";
+
+  function kurslariFiltrele() {
+    var yas = +$("#yasFiltre").val();
+    var gorunen = 0;
+    $(".kurs-kutu").each(function () {
+      var kutu = $(this);
+      var kategoriUygun = seciliKategori === "hepsi" || kutu.data("kategori") === seciliKategori;
+      var yasUygun = !yas || (yas >= +kutu.data("yas-min") && yas <= +kutu.data("yas-max"));
+      var goster = kategoriUygun && yasUygun;
+      kutu.toggle(goster);
+      if (goster) gorunen++;
+    });
+    $("#kursYok").toggleClass("d-none", gorunen > 0);
+  }
+
+  $(".kurs-filtre button").on("click", function () {
+    $(".kurs-filtre button").removeClass("active");
+    $(this).addClass("active");
+    seciliKategori = $(this).data("kategori");
+    kurslariFiltrele();
+  });
+  $("#yasFiltre").on("change", kurslariFiltrele);
+</script>
+  </body>
+</html>

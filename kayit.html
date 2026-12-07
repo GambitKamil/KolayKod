@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Kayıt Ol | KolayKod</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="çocuklar için kodlama, online kodlama kursu, Scratch, Python, robotik, yapay zeka" name="keywords" />
+    <meta content="KolayKod: 7–15 yaş arası çocuklar için Scratch, Python, Robotik ve Yapay Zeka alanlarında canlı online kodlama kursları." name="description" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" /> <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" /> <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-light position-relative shadow">
+      <nav
+        class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0 px-lg-5"
+      >
+        <a
+          href="index.html"
+          class="navbar-brand font-weight-bold text-secondary"
+          style="font-size: 50px"
+        >
+          <i class="fa fa-code"></i>
+          <span class="text-primary">KolayKod</span>
+        </a>
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-toggle="collapse"
+          data-target="#navbarCollapse"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navbarCollapse"
+        >
+          <div class="navbar-nav font-weight-bold mx-auto py-0">
+            <a href="index.html" class="nav-item nav-link">Ana Sayfa</a>
+            <a href="hakkimizda.html" class="nav-item nav-link">Hakkımızda</a>
+            <a href="misyon-vizyon.html" class="nav-item nav-link">Misyon-Vizyon</a>
+            <div class="nav-item dropdown">
+              <a
+                href="kurslarimiz.html"
+                class="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                >Kurslarımız</a
+              >
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="kurslarimiz.html" class="dropdown-item font-weight-bold">Tüm Kurslar</a>
+                <div class="dropdown-divider"></div>
+                <a href="kurs-scratch.html" class="dropdown-item">Scratch ile Kodlama</a>
+                <a href="kurs-python.html" class="dropdown-item">Python Programlama</a>
+                <a href="kurs-robotik.html" class="dropdown-item">Robotik Kodlama</a>
+              </div>
+            </div>
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                >Birimlerimiz</a
+              >
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="birim-egitim.html" class="dropdown-item">Eğitim Birimi</a>
+                <a href="birim-mufredat.html" class="dropdown-item">Müfredat Birimi</a>
+                <a href="birim-destek.html" class="dropdown-item">Veli & Öğrenci Destek</a>
+              </div>
+            </div>
+            <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+            <a href="rakamlarla.html" class="nav-item nav-link">Rakamlarla</a>
+            <a href="iletisim.html" class="nav-item nav-link">İletişim</a>
+          </div>
+          <a href="kayit.html" class="btn btn-primary px-4">Kayıt Ol</a>
+        </div>
+      </nav>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-primary mb-5">
+      <div
+        class="d-flex flex-column align-items-center justify-content-center"
+        style="min-height: 400px"
+      >
+        <h3 class="display-3 font-weight-bold text-white">Kayıt Ol</h3>
+        <div class="d-inline-flex text-white">
+          <p class="m-0"><a class="text-white" href="index.html">Ana Sayfa</a></p>
+          <p class="m-0 px-2">/</p>
+          <p class="m-0">Kayıt Ol</p>
+        </div>
+      </div>
+    </div>
+    <!-- Header End -->
+     <!-- Kayıt Start -->
+<div class="container py-5">
+  <div class="text-center pb-2">
+    <p class="section-title px-5"><span class="px-2">Kayıt Ol</span></p>
+    <h1 class="mb-3">Kodlama Macerasına Katıl!</h1>
+    <p class="text-muted mb-5">Formu doldurun, eğitim danışmanımız 24 saat içinde sizi arayarak grubunuzu ve ders saatinizi belirlesin.</p>
+  </div>
+
+  <div class="row">
+    <div class="col-lg-8 mb-5">
+      <div class="iletisim-kart shadow-sm rounded p-4 p-md-5">
+        <div id="kayitSonuc"></div>
+
+        <form id="kayitForm" novalidate>
+          <h5 class="mb-3"><i class="fa fa-clipboard-list text-primary mr-2"></i>Başvuru Türü</h5>
+          <div class="form-group">
+            <div class="custom-control custom-radio custom-control-inline">
+              <input type="radio" id="turKayit" name="tur" value="Kurs Kaydı" class="custom-control-input" checked />
+              <label class="custom-control-label" for="turKayit">Kurs Kaydı</label>
+            </div>
+            <div class="custom-control custom-radio custom-control-inline">
+              <input type="radio" id="turDeneme" name="tur" value="Ücretsiz Deneme Dersi" class="custom-control-input" />
+              <label class="custom-control-label" for="turDeneme">Ücretsiz Deneme Dersi</label>
+            </div>
+          </div>
+
+          <h5 class="mt-4 mb-3"><i class="fa fa-child text-primary mr-2"></i>Öğrenci Bilgileri</h5>
+          <div class="form-row">
+            <div class="form-group col-md-8">
+              <label for="ogrenciAd">Öğrenci Ad Soyad *</label>
+              <input type="text" class="form-control" id="ogrenciAd" required />
+              <div class="invalid-feedback">Lütfen öğrencinin adını yazın.</div>
+            </div>
+            <div class="form-group col-md-4">
+              <label for="ogrenciYas">Yaş *</label>
+              <select class="custom-select" id="ogrenciYas" required>
+                <option value="">Seçiniz</option>
+                <option>7</option><option>8</option><option>9</option><option>10</option><option>11</option>
+                <option>12</option><option>13</option><option>14</option><option>15</option>
+              </select>
+              <div class="invalid-feedback">Lütfen yaş seçin.</div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label for="kurs">Kurs *</label>
+              <select class="custom-select" id="kurs" required>
+                <option value="">Kurs seçiniz</option>
+                <option value="scratch">Scratch ile Kodlama (7–10 yaş)</option>
+                <option value="python">Python Programlama (11–15 yaş)</option>
+                <option value="robotik">Robotik Kodlama (9–14 yaş)</option>
+              </select>
+              <div class="invalid-feedback">Lütfen bir kurs seçin.</div>
+            </div>
+            <div class="form-group col-md-6">
+              <label for="saat">Tercih Edilen Ders Saati *</label>
+              <select class="custom-select" id="saat" required>
+                <option value="">Seçiniz</option>
+                <option>Hafta içi 17:00–18:00</option>
+                <option>Hafta içi 19:00–20:00</option>
+                <option>Hafta sonu 11:00–12:00</option>
+                <option>Hafta sonu 14:00–15:00</option>
+              </select>
+              <div class="invalid-feedback">Lütfen bir ders saati seçin.</div>
+            </div>
+          </div>
+          <div id="yasUyari" class="alert alert-warning py-2 d-none"></div>
+
+          <h5 class="mt-4 mb-3"><i class="fa fa-user text-primary mr-2"></i>Veli Bilgileri</h5>
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label for="veliAd">Veli Ad Soyad *</label>
+              <input type="text" class="form-control" id="veliAd" required />
+              <div class="invalid-feedback">Lütfen velinin adını yazın.</div>
+            </div>
+            <div class="form-group col-md-6">
+              <label for="veliTel">Telefon *</label>
+              <input type="tel" class="form-control" id="veliTel" placeholder="05xx xxx xx xx" pattern="[0-9 +()-]{10,}" required />
+              <div class="invalid-feedback">Lütfen geçerli bir telefon numarası yazın.</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="veliEposta">E-posta *</label>
+            <input type="email" class="form-control" id="veliEposta" required />
+            <div class="invalid-feedback">Lütfen geçerli bir e-posta adresi yazın.</div>
+          </div>
+          <div class="form-group">
+            <label for="not">Eklemek istedikleriniz</label>
+            <textarea class="form-control" id="not" rows="3"></textarea>
+          </div>
+
+          <div class="form-group">
+            <div class="custom-control custom-checkbox">
+              <input type="checkbox" class="custom-control-input" id="kayitKvkk" required />
+              <label class="custom-control-label" for="kayitKvkk">KVKK aydınlatma metnini okudum, kişisel verilerimin işlenmesini kabul ediyorum. *</label>
+              <div class="invalid-feedback">Devam etmek için onay vermeniz gerekiyor.</div>
+            </div>
+          </div>
+
+          <button class="btn btn-primary py-2 px-5" type="submit"><i class="fa fa-check mr-2"></i>Başvuruyu Gönder</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="col-lg-4 mb-5 d-flex flex-column">
+      <div class="kurs-fiyat-kart shadow-sm rounded p-4 mb-4">
+        <h5 class="mb-3">Kayıt Nasıl İşler?</h5>
+        <div class="d-flex mb-3"><span class="kayit-adim mr-3">1</span><p class="m-0">Formu doldurup başvurunuzu gönderin.</p></div>
+        <div class="d-flex mb-3"><span class="kayit-adim mr-3">2</span><p class="m-0">Eğitim danışmanımız 24 saat içinde sizi arasın.</p></div>
+        <div class="d-flex mb-3"><span class="kayit-adim mr-3">3</span><p class="m-0">Ücretsiz deneme dersine katılın.</p></div>
+        <div class="d-flex"><span class="kayit-adim mr-3">4</span><p class="m-0">Grubunuza katılın ve kodlamaya başlayın!</p></div>
+      </div>
+      <div class="shadow-sm rounded p-4 text-center flex-grow-1 d-flex flex-column justify-content-center" style="background: #fff8e1">
+        <i class="fa fa-gift fa-3x text-warning mb-2"></i>
+        <h5>Yılbaşı Kampanyası</h5>
+        <p class="m-0">31 Aralık'a kadar tüm kurslarda <strong>%25 indirim!</strong></p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Kayıt End -->
+    <!-- Footer Start -->
+    <div
+      class="container-fluid bg-secondary text-white mt-5 py-5 px-sm-3 px-md-5 site-footer"
+    >
+      <div class="row pt-5">
+        <div class="col-lg-3 col-md-6 mb-5">
+          <a
+            href="index.html"
+            class="navbar-brand font-weight-bold text-primary m-0 mb-4 p-0"
+            style="font-size: 40px; line-height: 40px"
+          >
+            <i class="fa fa-code"></i>
+            <span class="text-white">KolayKod</span>
+          </a>
+          <p>
+            7–15 yaş arası çocuklar için online kodlama akademisi. Scratch'ten Python'a, robotikten yapay zekaya kadar eğlenceli ve proje tabanlı dersler.
+          </p>
+          <div class="d-flex justify-content-start mt-4">
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.youtube.com/"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.facebook.com/"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.linkedin.com/"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://instagram.com/"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">İletişim</h3>
+          <div class="d-flex">
+            <h4 class="fa fa-map-marker-alt text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Adres</h5>
+              <p> Ayzma mahallesi, Kocaeli/İzmit</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <h4 class="fa fa-envelope text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">E-posta</h5>
+              <p>21kamilov.magomedkamil@gmail.com</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <h4 class="fa fa-phone-alt text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Telefon</h5>
+              <p>+90 123 4567892</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Hızlı Bağlantılar</h3>
+          <div class="d-flex flex-column justify-content-start">
+            <a class="text-white mb-2" href="index.html"
+              ><i class="fa fa-angle-right mr-2"></i>Ana Sayfa</a
+            >
+            <a class="text-white mb-2" href="hakkimizda.html"
+              ><i class="fa fa-angle-right mr-2"></i>Hakkımızda</a
+            >
+            <a class="text-white mb-2" href="misyon-vizyon.html"
+              ><i class="fa fa-angle-right mr-2"></i>Misyon-Vizyon</a
+            >
+            <a class="text-white mb-2" href="kurslarimiz.html"
+              ><i class="fa fa-angle-right mr-2"></i>Kurslarımız</a
+            >
+            <a class="text-white mb-2" href="duyurular.html"
+              ><i class="fa fa-angle-right mr-2"></i>Duyurular</a
+            >
+            <a class="text-white mb-2" href="rakamlarla.html"
+              ><i class="fa fa-angle-right mr-2"></i>Rakamlarla</a
+            >
+            <a class="text-white mb-2" href="iletisim.html"
+              ><i class="fa fa-angle-right mr-2"></i>İletişim</a>
+              <a class="text-white" href="admin/giris.html"
+              ><i class="fa fa-angle-right mr-2"></i>Yönetim Paneli</a>
+          </div>
+        </div>
+       <div class="col-lg-3 col-md-6 mb-5">
+  <div class="d-flex align-items-center mb-4">
+    <img
+      src="img/kou-logo.png"
+      alt="Kocaeli Üniversitesi logosu"
+      class="kou-logo mr-3"
+    />
+    <h3 class="text-primary m-0">Tasarımcı</h3>
+  </div>
+
+  <h5 class="text-white mb-1">Magomedkamil Kamilov</h5>
+  <p>Öğrenci No: 231307124</p>
+
+  <h5 class="text-white mb-1">Kocaeli Üniversitesi</h5>
+  <p>Teknoloji Fakültesi<br />Bilişim Sistemleri Mühendisliği</p>
+
+  <h5 class="text-white mb-1">TBL303 Web Tasarımı</h5>
+  <p class="m-0">2026–2027 Güz Dönemi Projesi</p>
+</div>
+  </div>
+      <div
+        class="container-fluid pt-5"
+        style="border-top: 1px solid rgba(23, 162, 184, 0.2) ;"
+      >
+        <p class="m-0 text-center text-white">
+          &copy;
+          <a class="text-primary font-weight-bold" href="index.html">KolayKod</a>.
+          Tüm hakları saklıdır.
+
+          <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+          Designed by
+          <a class="text-primary font-weight-bold" href="https://htmlcodex.com"
+            >HTML Codex</a
+          >
+          <br />Distributed By:
+          <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+        </p>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary p-3 back-to-top"
+      ><i class="fa fa-angle-double-up"></i
+    ></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Contact Javascript File -->
+     
+     
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+  // Adres çubuğundan kurs ve tür bilgisini al: kayit.html?kurs=python  veya  kayit.html?tur=deneme
+  var parametre = new URLSearchParams(location.search);
+  if (parametre.get("kurs")) $("#kurs").val(parametre.get("kurs"));
+  if (parametre.get("tur") === "deneme") $("#turDeneme").prop("checked", true);
+
+  // Yaş ile kurs uyumunu kontrol et
+  var yasAraligi = { scratch: [7, 10], python: [11, 15], robotik: [9, 14] };
+  function yasKontrol() {
+    var yas = +$("#ogrenciYas").val();
+    var kurs = $("#kurs").val();
+    if (yas && kurs) {
+      var aralik = yasAraligi[kurs];
+      if (yas < aralik[0] || yas > aralik[1]) {
+        $("#yasUyari").removeClass("d-none").text(
+          "Bilgi: Seçtiğiniz kurs " + aralik[0] + "–" + aralik[1] + " yaş için önerilmektedir. Danışmanımız size uygun kursu birlikte belirleyecektir."
+        );
+        return;
+      }
+    }
+    $("#yasUyari").addClass("d-none");
+  }
+  $("#ogrenciYas, #kurs").on("change", yasKontrol);
+
+  $("#kayitForm").on("submit", function (e) {
+    e.preventDefault();
+    if (!this.checkValidity()) {
+      $(this).addClass("was-validated");
+      return;
+    }
+
+    var basvuruNo = "KK-" + Date.now().toString().slice(-6);
+    var basvuru = {
+      id: basvuruNo,
+      tur: $("input[name='tur']:checked").val(),
+      ogrenciAd: $("#ogrenciAd").val(),
+      yas: $("#ogrenciYas").val(),
+      kurs: $("#kurs option:selected").text(),
+      saat: $("#saat").val(),
+      veliAd: $("#veliAd").val(),
+      telefon: $("#veliTel").val(),
+      eposta: $("#veliEposta").val(),
+      not: $("#not").val(),
+      tarih: new Date().toLocaleString("tr-TR"),
+      durum: "Yeni"
+    };
+
+    // Yönetim paneli (admin/basvurular.html) bu listeyi okur
+    var liste = JSON.parse(localStorage.getItem("kk_basvurular") || "[]");
+    liste.unshift(basvuru);
+    localStorage.setItem("kk_basvurular", JSON.stringify(liste));
+
+    $("#kayitSonuc").html(
+      '<div class="alert alert-success"><h5 class="alert-heading"><i class="fa fa-check-circle mr-2"></i>Başvurunuz alındı!</h5>' +
+        "Başvuru numaranız: <strong>" + basvuruNo + "</strong>. Eğitim danışmanımız 24 saat içinde sizinle iletişime geçecektir.</div>"
+    );
+    this.reset();
+    $(this).removeClass("was-validated");
+    $("html, body").animate({ scrollTop: $("#kayitSonuc").offset().top - 120 }, 400);
+  });
+</script>
+  </body>
+</html>

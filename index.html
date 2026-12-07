@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <title>KolayKod</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="çocuklar için kodlama, online kodlama kursu, Scratch, Python, robotik, yapay zeka" name="keywords" />
+    <meta content="KolayKod: 7–15 yaş arası çocuklar için Scratch, Python, Robotik ve Yapay Zeka alanlarında canlı online kodlama kursları." name="description" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" /> <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" /> <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-light position-relative shadow">
+      <nav
+        class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0 px-lg-5"
+      >
+        <a
+          href="index.html"
+          class="navbar-brand font-weight-bold text-secondary"
+          style="font-size: 50px"
+        >
+          <i class="fa fa-code"></i>
+          <span class="text-primary">KolayKod</span>
+        </a>
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-toggle="collapse"
+          data-target="#navbarCollapse"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navbarCollapse"
+        >
+          <div class="navbar-nav font-weight-bold mx-auto py-0">
+            <a href="index.html" class="nav-item nav-link active">Ana Sayfa</a>
+            <a href="hakkimizda.html" class="nav-item nav-link">Hakkımızda</a>
+            <a href="misyon-vizyon.html" class="nav-item nav-link">Misyon-Vizyon</a>
+            <div class="nav-item dropdown">
+              <a
+                href="kurslarimiz.html"
+                class="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                >Kurslarımız</a
+              >
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="kurslarimiz.html" class="dropdown-item font-weight-bold">Tüm Kurslar</a>
+                <div class="dropdown-divider"></div>
+                <a href="kurs-scratch.html" class="dropdown-item">Scratch ile Kodlama</a>
+                <a href="kurs-python.html" class="dropdown-item">Python Programlama</a>
+                <a href="kurs-robotik.html" class="dropdown-item">Robotik Kodlama</a>
+              </div>
+            </div>
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                >Birimlerimiz</a
+              >
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="birim-egitim.html" class="dropdown-item">Eğitim Birimi</a>
+                <a href="birim-mufredat.html" class="dropdown-item">Müfredat Birimi</a>
+                <a href="birim-destek.html" class="dropdown-item">Veli & Öğrenci Destek</a>
+              </div>
+            </div>
+            <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+            <a href="rakamlarla.html" class="nav-item nav-link">Rakamlarla</a>
+            <a href="iletisim.html" class="nav-item nav-link">İletişim</a>
+          </div>
+          <a href="kayit.html" class="btn btn-primary px-4">Kayıt Ol</a>
+        </div>
+      </nav>
+    </div>
+    <!-- Navbar End -->
+
+<!-- Slider Start -->
+<div id="kursSlider" class="carousel slide mb-5" data-ride="carousel" data-interval="4000" data-pause="false">
+  <ol class="carousel-indicators">
+    <li data-target="#kursSlider" data-slide-to="0" class="active"></li>
+    <li data-target="#kursSlider" data-slide-to="1"></li>
+    <li data-target="#kursSlider" data-slide-to="2"></li>
+  </ol>
+
+  <div class="carousel-inner">
+    <!-- Slayt 1 -->
+    <div class="carousel-item active bg-primary">
+      <div class="row align-items-center" style="min-height: 500px">
+        <div class="col-lg-6 text-center text-lg-left py-5">
+          <h4 class="text-white mb-3">7–10 yaş</h4>
+          <h1 class="display-4 font-weight-bold text-white">Scratch ile Kodlama</h1>
+          <p class="text-white mb-4">Blok tabanlı kodlamayla ilk oyununu ve animasyonunu yap. Haftada 2 ders, tamamen online.</p>
+          <a href="kurs-scratch.html" class="btn btn-slider py-3 px-5 stretched-link">Kursu İncele</a>
+        </div>
+        <div class="col-lg-6 text-center pb-5 pb-lg-0">
+          <img class="img-fluid rounded" src="img/slide-1.jpg" alt="Scratch ile Kodlama kursu" style="max-height: 400px" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Slayt 2 -->
+    <div class="carousel-item bg-secondary">
+      <div class="row align-items-center" style="min-height: 500px">
+        <div class="col-lg-6 text-center text-lg-left py-5">
+          <h4 class="text-white mb-3">11–15 yaş</h4>
+          <h1 class="display-4 font-weight-bold text-white">Python Programlama</h1>
+          <p class="text-white mb-4">Gerçek kod yazmayı öğren: oyunlar, hesap makineleri ve küçük yapay zeka projeleri geliştir.</p>
+          <a href="kurs-python.html" class="btn btn-slider py-3 px-5 stretched-link">Kursu İncele</a>
+        </div>
+        <div class="col-lg-6 text-center pb-5 pb-lg-0">
+          <img class="img-fluid rounded" src="img/slide-2.jpg" alt="Python Programlama kursu" style="max-height: 400px" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Slayt 3 -->
+    <div class="carousel-item" style="background: #6f42c1">
+      <div class="row align-items-center" style="min-height: 500px">
+        <div class="col-lg-6 text-center text-lg-left py-5">
+          <h4 class="text-white mb-3">9–14 yaş</h4>
+          <h1 class="display-4 font-weight-bold text-white">Robotik Kodlama</h1>
+          <p class="text-white mb-4">Sanal robotları programla, sensörleri ve motorları kontrol etmeyi eğlenerek öğren.</p>
+          <a href="kurs-robotik.html" class="btn btn-slider py-3 px-5 stretched-link">Kursu İncele</a>
+        </div>
+        <div class="col-lg-6 text-center pb-5 pb-lg-0">
+          <img class="img-fluid rounded" src="img/slide-3.jpg" alt="Robotik Kodlama kursu" style="max-height: 400px" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="carousel-control-prev" href="#kursSlider" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#kursSlider" role="button" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+</div>
+<!-- Slider End -->
+ <!-- Duyurular Start -->
+<div class="container py-5">
+  <div class="text-center pb-2">
+    <p class="section-title px-5"><span class="px-2">Duyurular & Kampanyalar</span></p>
+    <h1 class="mb-4">Son Duyurular</h1>
+  </div>
+
+  <div class="duyuru-liste">
+    <!-- Duyuru 1 -->
+    <a href="#" class="duyuru-item" data-toggle="modal" data-target="#duyuru1">
+      <div class="duyuru-tarih">
+        <span>05</span>
+        <small>Ara</small>
+      </div>
+      <div class="flex-grow-1">
+        <span class="badge badge-kampanya mb-1">Kampanya</span>
+        <h5 class="mb-1">Yılbaşı Kampanyası: Tüm Kurslarda %25 İndirim</h5>
+        <p class="m-0 text-muted">31 Aralık'a kadar yapılan kayıtlarda geçerli...</p>
+      </div>
+      <i class="fa fa-chevron-right text-primary"></i>
+    </a>
+    <!-- Duyuru 2 -->
+    <a href="#" class="duyuru-item" data-toggle="modal" data-target="#duyuru2">
+      <div class="duyuru-tarih">
+        <span>28</span>
+        <small>Kas</small>
+      </div>
+      <div class="flex-grow-1">
+        <span class="badge badge-etkinlik mb-1">Etkinlik</span>
+        <h5 class="mb-1">KolayKod Kış Hackathonu Başvuruları Açıldı</h5>
+        <p class="m-0 text-muted">9–15 yaş arası öğrencilerimiz takım olarak katılabilir</p>
+      </div>
+      <i class="fa fa-chevron-right text-primary"></i>
+    </a>
+    <!-- Duyuru 3 -->
+    <a href="#" class="duyuru-item" data-toggle="modal" data-target="#duyuru3">
+      <div class="duyuru-tarih">
+        <span>20</span>
+        <small>Kas</small>
+      </div>
+      <div class="flex-grow-1">
+        <span class="badge badge-duyuru mb-1">Duyuru</span>
+        <h5 class="mb-1">Yarıyıl Tatili Kodlama Kampı Programı</h5>
+        <p class="m-0 text-muted">Yarıyıl tatil kampı programı iki hafta sürecek</p>
+      </div>
+      <i class="fa fa-chevron-right text-primary"></i>
+    </a>
+    <!-- Duyuru 4 -->
+    <a href="#" class="duyuru-item" data-toggle="modal" data-target="#duyuru4">
+      <div class="duyuru-tarih">
+        <span>12</span>
+        <small>Kas</small>
+      </div>
+      <div class="flex-grow-1">
+        <span class="badge badge-kampanya mb-1">Kampanya</span>
+        <h5 class="mb-1">Kardeş İndirimi: İkinci Kardeşe %40</h5>
+        <p class="m-0 text-muted">Kardeşler için özel indirim fırsatı!</p>
+      </div>
+      <i class="fa fa-chevron-right text-primary"></i>
+    </a>
+    <!-- Duyuru 5 -->
+    <a href="#" class="duyuru-item" data-toggle="modal" data-target="#duyuru5">
+      <div class="duyuru-tarih">
+        <span>05</span>
+        <small>Kas</small>
+      </div>
+      <div class="flex-grow-1">
+        <span class="badge badge-duyuru mb-1">Duyuru</span>
+        <h5 class="mb-1">Yeni Kurs: Yapay Zeka Dedektifleri Başlıyor</h5>
+        <p class="m-0 text-muted">Yeni nesil teknolojiyle tanışma ve üretme zamanı!</p>
+      </div>
+      <i class="fa fa-chevron-right text-primary"></i>
+    </a>
+  </div>
+
+  <div class="text-center mt-4">
+    <a href="duyurular.html" class="btn btn-primary py-2 px-5">Daha Fazla</a>
+  </div>
+</div>
+<!-- Duyurular End -->
+  <!-- Özellikler Start -->
+    <div class="container-fluid pt-5">
+      <div class="container pb-3">
+        <div class="text-center pb-2">
+          <p class="section-title px-5"><span class="px-2">Neden KolayKod?</span></p>
+          <h1 class="mb-4">Kodlamayı Eğlenceli Hale Getiriyoruz</h1>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-6 pb-1">
+            <div class="d-flex bg-light shadow-sm border-top rounded mb-4" style="padding: 30px">
+              <i class="fa fa-video fa-3x text-primary mb-3"></i>
+              <div class="pl-4">
+                <h4>Canlı Online Dersler</h4>
+                <p class="m-0">Eğitmenle birebir etkileşimli canlı dersler, evden güvenle.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 pb-1">
+            <div class="d-flex bg-light shadow-sm border-top rounded mb-4" style="padding: 30px">
+              <i class="fa fa-users fa-3x text-primary mb-3"></i>
+              <div class="pl-4">
+                <h4>Küçük Gruplar</h4>
+                <p class="m-0">En fazla 8 kişilik gruplarla her çocuğa yeterli ilgi.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 pb-1">
+            <div class="d-flex bg-light shadow-sm border-top rounded mb-4" style="padding: 30px">
+              <i class="fa fa-gamepad fa-3x text-primary mb-3"></i>
+              <div class="pl-4">
+                <h4>Proje Tabanlı</h4>
+                <p class="m-0">Her hafta kendi oyununu, animasyonunu veya robotunu üret.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 pb-1">
+            <div class="d-flex bg-light shadow-sm border-top rounded mb-4" style="padding: 30px">
+              <i class="fa fa-chart-line fa-3x text-primary mb-3"></i>
+              <div class="pl-4">
+                <h4>Veli Raporu</h4>
+                <p class="m-0">Çocuğunuzun gelişimini her ay detaylı raporla takip edin.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 pb-1">
+            <div class="d-flex bg-light shadow-sm border-top rounded mb-4" style="padding: 30px">
+              <i class="fa fa-clock fa-3x text-primary mb-3"></i>
+              <div class="pl-4">
+                <h4>Esnek Saatler</h4>
+                <p class="m-0">Hafta içi akşam ve hafta sonu ders seçenekleri.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 pb-1">
+            <div class="d-flex bg-light shadow-sm border-top rounded mb-4" style="padding: 30px">
+              <i class="fa fa-certificate fa-3x text-primary mb-3"></i>
+              <div class="pl-4">
+                <h4>Sertifika</h4>
+                <p class="m-0">Kursu tamamlayan her öğrenciye katılım sertifikası.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Özellikler End -->
+
+    <!-- About Start -->
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-5">
+            <img class="img-fluid rounded mb-5 mb-lg-0" src="img/about-1.jpg" alt="KolayKod öğrencileri" />
+          </div>
+          <div class="col-lg-7">
+            <p class="section-title pr-5"><span class="pr-2">Hakkımızda</span></p>
+            <h1 class="mb-4">Çocuklar İçin Kodlamayı Kolaylaştırıyoruz</h1>
+            <p>KolayKod, 7–15 yaş arası çocuklara Scratch, Python ve Robotik alanlarında canlı online kodlama dersleri veren bir eğitim akademisidir. Amacımız çocuklarımızı teknolojiyi yalnızca kullanan değil, onu üreten bireyler olarak yetiştirmektir.</p>
+            <div class="row pt-2 pb-4">
+              <div class="col-6 col-md-4">
+                <img class="img-fluid rounded" src="img/about-2.jpg" alt="Online kodlama dersi" />
+              </div>
+              <div class="col-6 col-md-8">
+                <ul class="list-inline m-0">
+                  <li class="py-2 border-top border-bottom"><i class="fa fa-check text-primary mr-3"></i>Pedagojik formasyonlu eğitmenler</li>
+                  <li class="py-2 border-bottom"><i class="fa fa-check text-primary mr-3"></i>Yaşa uygun Türkçe müfredat</li>
+                  <li class="py-2 border-bottom"><i class="fa fa-check text-primary mr-3"></i>Reklamsız, güvenli öğrenme ortamı</li>
+                </ul>
+              </div>
+            </div>
+            <a href="hakkimizda.html" class="btn btn-primary mt-2 py-2 px-4">Daha Fazla Bilgi</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- About End -->
+
+    <!-- Kurslar Start -->
+    <div class="container-fluid pt-5">
+      <div class="container">
+        <div class="text-center pb-2">
+          <p class="section-title px-5"><span class="px-2">Kurslarımız</span></p>
+          <h1 class="mb-4">Çocuğunuza Uygun Kursu Seçin</h1>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 mb-5">
+            <div class="card border-0 bg-light shadow-sm pb-2 h-100">
+              <img class="card-img-top mb-2" src="img/slide-1.jpg" alt="Scratch ile Kodlama" style="height: 230px; object-fit: cover" />
+              <div class="card-body text-center">
+                <h4 class="card-title">Scratch ile Kodlama</h4>
+                <p class="card-text">Blok tabanlı kodlamayla ilk oyununu ve animasyonunu yap.</p>
+              </div>
+              <div class="card-footer bg-transparent py-4 px-5">
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Yaş</strong></div><div class="col-6 py-1">7–10 yaş</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Süre</strong></div><div class="col-6 py-1">8 hafta</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Seviye</strong></div><div class="col-6 py-1">Başlangıç</div></div>
+                <div class="row"><div class="col-6 py-1 text-right border-right"><strong>Ücret</strong></div><div class="col-6 py-1">₺2.400</div></div>
+              </div>
+              <a href="kurs-scratch.html" class="btn btn-primary px-4 mx-auto mb-4">Kursu İncele</a>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-5">
+            <div class="card border-0 bg-light shadow-sm pb-2 h-100">
+              <img class="card-img-top mb-2" src="img/slide-2.jpg" alt="Python Programlama" style="height: 230px; object-fit: cover" />
+              <div class="card-body text-center">
+                <h4 class="card-title">Python Programlama</h4>
+                <p class="card-text">Gerçek kod yaz: oyunlar, uygulamalar ve sohbet botları.</p>
+              </div>
+              <div class="card-footer bg-transparent py-4 px-5">
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Yaş</strong></div><div class="col-6 py-1">11–15 yaş</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Süre</strong></div><div class="col-6 py-1">12 hafta</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Seviye</strong></div><div class="col-6 py-1">Başlangıç–Orta</div></div>
+                <div class="row"><div class="col-6 py-1 text-right border-right"><strong>Ücret</strong></div><div class="col-6 py-1">₺3.600</div></div>
+              </div>
+              <a href="kurs-python.html" class="btn btn-primary px-4 mx-auto mb-4">Kursu İncele</a>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-5">
+            <div class="card border-0 bg-light shadow-sm pb-2 h-100">
+              <img class="card-img-top mb-2" src="img/slide-3.jpg" alt="Robotik Kodlama" style="height: 230px; object-fit: cover" />
+              <div class="card-body text-center">
+                <h4 class="card-title">Robotik Kodlama</h4>
+                <p class="card-text">Sanal robotları programla, sensör ve motorları kontrol et.</p>
+              </div>
+              <div class="card-footer bg-transparent py-4 px-5">
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Yaş</strong></div><div class="col-6 py-1">9–14 yaş</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Süre</strong></div><div class="col-6 py-1">10 hafta</div></div>
+                <div class="row border-bottom"><div class="col-6 py-1 text-right border-right"><strong>Seviye</strong></div><div class="col-6 py-1">Başlangıç</div></div>
+                <div class="row"><div class="col-6 py-1 text-right border-right"><strong>Ücret</strong></div><div class="col-6 py-1">₺3.000</div></div>
+              </div>
+              <a href="kurs-robotik.html" class="btn btn-primary px-4 mx-auto mb-4">Kursu İncele</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Kurslar End -->
+
+    <!-- Deneme Dersi Start -->
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7 mb-5 mb-lg-0">
+            <p class="section-title pr-5"><span class="pr-2">Ücretsiz Deneme Dersi</span></p>
+            <h1 class="mb-4">Çocuğunuz İçin Ücretsiz Deneme Dersi Ayırtın</h1>
+            <p>Kayıt olmadan önce derslerimizi tanıyın! 45 dakikalık ücretsiz deneme dersinde çocuğunuz eğitmenimizle ilk projesini yapar, siz de eğitim yaklaşımımızı yakından görürsünüz.</p>
+            <ul class="list-inline m-0">
+              <li class="py-2"><i class="fa fa-check text-success mr-3"></i>Tamamen ücretsiz, hiçbir yükümlülük yok</li>
+              <li class="py-2"><i class="fa fa-check text-success mr-3"></i>Size uygun gün ve saatte</li>
+              <li class="py-2"><i class="fa fa-check text-success mr-3"></i>Ders sonunda seviye değerlendirmesi</li>
+            </ul>
+          </div>
+          <div class="col-lg-5">
+            <div class="card border-0">
+              <div class="card-header bg-secondary text-center p-4">
+                <h1 class="text-white m-0">Yerini Ayırt</h1>
+              </div>
+              <div class="card-body rounded-bottom bg-primary p-5">
+                <!-- Kurs seçimi kayıt sayfasına aktarılır: kayit.html?kurs=...&tur=deneme -->
+                <form action="kayit.html" method="get">
+                  <input type="hidden" name="tur" value="deneme" />
+                  <div class="form-group">
+                    <label for="denemeKurs" class="text-white font-weight-bold">Hangi kursu denemek istersiniz?</label>
+                    <select class="custom-select border-0 px-4" style="height: 47px" id="denemeKurs" name="kurs" required>
+                      <option value="">Kurs seçiniz</option>
+                      <option value="scratch">Scratch ile Kodlama (7–10 yaş)</option>
+                      <option value="python">Python Programlama (11–15 yaş)</option>
+                      <option value="robotik">Robotik Kodlama (9–14 yaş)</option>
+                    </select>
+                  </div>
+                  <button class="btn btn-secondary btn-block border-0 py-3" type="submit">Deneme Dersi Ayırt</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Deneme Dersi End -->
+
+    <!-- Rakamlar Kısa Start -->
+    <div class="container-fluid py-5" style="background: #e3f6f9">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <i class="fa fa-user-graduate fa-2x text-primary mb-2"></i>
+            <h2 class="m-0">4.850+</h2>
+            <p class="m-0">Öğrenci</p>
+          </div>
+          <div class="col-6 col-md-3 mb-4 mb-md-0">
+            <i class="fa fa-chalkboard-teacher fa-2x text-primary mb-2"></i>
+            <h2 class="m-0">42</h2>
+            <p class="m-0">Eğitmen</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <i class="fa fa-map-marked-alt fa-2x text-primary mb-2"></i>
+            <h2 class="m-0">63</h2>
+            <p class="m-0">İl</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <i class="fa fa-smile fa-2x text-primary mb-2"></i>
+            <h2 class="m-0">%97</h2>
+            <p class="m-0">Veli Memnuniyeti</p>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="rakamlarla.html" class="btn btn-outline-primary px-4">Tüm İstatistikler</a>
+        </div>
+      </div>
+    </div>
+    <!-- Rakamlar Kısa End -->
+
+    <!-- Team Start -->
+    <div class="container-fluid pt-5">
+      <div class="container">
+        <div class="text-center pb-2">
+          <p class="section-title px-5"><span class="px-2">Eğitmenlerimiz</span></p>
+          <h1 class="mb-4">Uzman Eğitmen Kadromuz</h1>
+        </div>
+        <div class="row">
+          <div class="col-md-6 col-lg-3 text-center team mb-5">
+            <div class="position-relative overflow-hidden mb-4" style="border-radius: 100%">
+              <img class="img-fluid w-100" src="img/team-1.jpg" alt="Elif Yılmaz" />
+              <div class="team-social d-flex align-items-center justify-content-center w-100 h-100 position-absolute">
+                <a class="btn btn-outline-light text-center mr-2 px-0" style="width: 38px; height: 38px" href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a class="btn btn-outline-light text-center px-0" style="width: 38px; height: 38px" href="#" aria-label="E-posta"><i class="fa fa-envelope"></i></a>
+              </div>
+            </div>
+            <h4>Elif Yılmaz</h4>
+            <i>Scratch Eğitmeni</i>
+          </div>
+          <div class="col-md-6 col-lg-3 text-center team mb-5">
+            <div class="position-relative overflow-hidden mb-4" style="border-radius: 100%">
+              <img class="img-fluid w-100" src="img/team-2.jpg" alt="Mert Demir" />
+              <div class="team-social d-flex align-items-center justify-content-center w-100 h-100 position-absolute">
+                <a class="btn btn-outline-light text-center mr-2 px-0" style="width: 38px; height: 38px" href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a class="btn btn-outline-light text-center px-0" style="width: 38px; height: 38px" href="#" aria-label="E-posta"><i class="fa fa-envelope"></i></a>
+              </div>
+            </div>
+            <h4>Mert Demir</h4>
+            <i>Python Eğitmeni</i>
+          </div>
+          <div class="col-md-6 col-lg-3 text-center team mb-5">
+            <div class="position-relative overflow-hidden mb-4" style="border-radius: 100%">
+              <img class="img-fluid w-100" src="img/team-3.jpg" alt="Zeynep Kaya" />
+              <div class="team-social d-flex align-items-center justify-content-center w-100 h-100 position-absolute">
+                <a class="btn btn-outline-light text-center mr-2 px-0" style="width: 38px; height: 38px" href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a class="btn btn-outline-light text-center px-0" style="width: 38px; height: 38px" href="#" aria-label="E-posta"><i class="fa fa-envelope"></i></a>
+              </div>
+            </div>
+            <h4>Zeynep Kaya</h4>
+            <i>Robotik Eğitmeni</i>
+          </div>
+          <div class="col-md-6 col-lg-3 text-center team mb-5">
+            <div class="position-relative overflow-hidden mb-4" style="border-radius: 100%">
+              <img class="img-fluid w-100" src="img/team-4.jpg" alt="Can Aydın" />
+              <div class="team-social d-flex align-items-center justify-content-center w-100 h-100 position-absolute">
+                <a class="btn btn-outline-light text-center mr-2 px-0" style="width: 38px; height: 38px" href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a class="btn btn-outline-light text-center px-0" style="width: 38px; height: 38px" href="#" aria-label="E-posta"><i class="fa fa-envelope"></i></a>
+              </div>
+            </div>
+            <h4>Can Aydın</h4>
+            <i>Yapay Zeka Eğitmeni</i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Team End -->
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid py-5">
+      <div class="container p-0">
+        <div class="text-center pb-2">
+          <p class="section-title px-5"><span class="px-2">Veli Yorumları</span></p>
+          <h1 class="mb-4">Veliler Ne Diyor?</h1>
+        </div>
+        <div class="owl-carousel testimonial-carousel">
+          <div class="testimonial-item px-3">
+            <div class="bg-light shadow-sm rounded mb-4 p-4">
+              <h3 class="fas fa-quote-left text-primary mr-3"></h3>
+              Oğlum Scratch kursundan sonra kendi oyununu yaptı ve bütün aileye oynattı. Ekran başında vakit geçirmek artık üretmek demek.
+            </div>
+            <div class="d-flex align-items-center">
+              <img class="rounded-circle" src="img/testimonial-1.jpg" style="width: 70px; height: 70px" alt="Ayşe Demir" />
+              <div class="pl-3"><h5>Ayşe Demir</h5><i>Öğretmen</i></div>
+            </div>
+          </div>
+          <div class="testimonial-item px-3">
+            <div class="bg-light shadow-sm rounded mb-4 p-4">
+              <h3 class="fas fa-quote-left text-primary mr-3"></h3>
+              Gruplar küçük olduğu için eğitmen her çocukla tek tek ilgileniyor. Aylık gelişim raporları çok faydalı.
+            </div>
+            <div class="d-flex align-items-center">
+              <img class="rounded-circle" src="img/testimonial-2.jpg" style="width: 70px; height: 70px" alt="Mehmet Kaya" />
+              <div class="pl-3"><h5>Mehmet Kaya</h5><i>Mühendis</i></div>
+            </div>
+          </div>
+          <div class="testimonial-item px-3">
+            <div class="bg-light shadow-sm rounded mb-4 p-4">
+              <h3 class="fas fa-quote-left text-primary mr-3"></h3>
+              Kızım Python kursunda ilk sohbet botunu yazdı. Derslere her hafta heyecanla katılıyor.
+            </div>
+            <div class="d-flex align-items-center">
+              <img class="rounded-circle" src="img/testimonial-3.jpg" style="width: 70px; height: 70px" alt="Selin Arslan" />
+              <div class="pl-3"><h5>Selin Arslan</h5><i>Doktor</i></div>
+            </div>
+          </div>
+          <div class="testimonial-item px-3">
+            <div class="bg-light shadow-sm rounded mb-4 p-4">
+              <h3 class="fas fa-quote-left text-primary mr-3"></h3>
+              Robotik kursu sayesinde oğlum fizik ve matematiğe de ilgi duymaya başladı. Kesinlikle tavsiye ederim.
+            </div>
+            <div class="d-flex align-items-center">
+              <img class="rounded-circle" src="img/testimonial-4.jpg" style="width: 70px; height: 70px" alt="Burak Yıldız" />
+              <div class="pl-3"><h5>Burak Yıldız</h5><i>Mimar</i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!-- Modal 1 -->
+<div class="modal fade" id="duyuru1" tabindex="-1" aria-labelledby="duyuru1Baslik" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-kampanya">Kampanya</span>
+          <small class="text-muted ml-2"><i class="far fa-calendar"></i> 05.12.2026</small>
+          <h4 class="modal-title mt-2" id="duyuru1Baslik">Yılbaşı Kampanyası: Tüm Kurslarda %25 İndirim</h4>
+        </div>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img src="img/duyuru-1.jpg" class="img-fluid rounded mb-3 w-100" style="max-height: 300px; object-fit: cover" alt="Yılbaşı kampanyası" />
+        <p>Yeni yıla kodlayarak girmeye ne dersiniz? KolayKod olarak 31 Aralık 2026 tarihine kadar yapılan tüm yeni kayıtlarda kurs ücretlerinde %25 indirim uyguluyoruz.</p>
+        <p>Kampanya; Scratch ile Kodlama, Python Programlama ve Robotik Kodlama kurslarının tamamında geçerlidir. Kayıt sonrası ilk 7 gün içinde ücretsiz iptal hakkınız bulunmaktadır.</p>
+        <p>Kampanya koşullarını aşağıdaki PDF dosyasından inceleyebilir, kayıt formunu doldurarak yerinizi hemen ayırtabilirsiniz.</p>
+
+        <h6 class="mt-4">Ekler</h6>
+        <a href="files/kampanya-kosullari.pdf" class="btn btn-outline-danger btn-sm mr-2 mb-2" download>
+          <i class="fa fa-file-pdf"></i> Kampanya Koşulları (PDF)
+        </a>
+        <a href="files/kayit-formu.docx" class="btn btn-outline-primary btn-sm mb-2" download>
+          <i class="fa fa-file-word"></i> Kayıt Formu (Word)
+        </a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="duyuru2" tabindex="-1" aria-labelledby="duyuru2Baslik" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-etkinlik">Etkinlik</span>
+          <small class="text-muted ml-2"><i class="far fa-calendar"></i> 28.11.2026</small>
+          <h4 class="modal-title mt-2" id="duyuru2Baslik">KolayKod Kış Hackathonu Başvuruları Açıldı</h4>
+        </div>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img src="img/duyuru-2.jpg" class="img-fluid rounded mb-3 w-100" style="max-height: 300px; object-fit: cover" alt="KolayKod Kış Hackathonu" />
+        <p>KolayKod Kış Hackathonu 27 Aralık 2026 Cumartesi günü online olarak gerçekleştirilecek! 9–15 yaş arası öğrencilerimiz 2–4 kişilik takımlar halinde yarışacak.</p>
+        <p>Bu yılın teması "Akıllı Şehir". Takımlar 6 saat içinde Scratch veya Python kullanarak şehir hayatını kolaylaştıran bir oyun ya da uygulama geliştirecek. Dereceye giren takımlara tablet, robotik setler ve sertifika hediye edilecektir.</p>
+        <p>Son başvuru tarihi 20 Aralık 2026'dır. Etkinlik afişini aşağıdan indirebilirsiniz.</p>
+
+        <h6 class="mt-4">Ekler</h6>
+        <a href="img/hackatohn.png" class="btn btn-outline-success btn-sm mr-2 mb-2" download>
+          <i class="fa fa-file-image"></i> Hackathon Afişi (Görsel)
+        </a>
+        <a href="files/kayit-formu.docx" class="btn btn-outline-primary btn-sm mb-2" download>
+          <i class="fa fa-file-word"></i> Başvuru Formu (Word)
+        </a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="duyuru3" tabindex="-1" aria-labelledby="duyuru3Baslik" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-duyuru">Duyuru</span>
+          <small class="text-muted ml-2"><i class="far fa-calendar"></i> 20.11.2026</small>
+          <h4 class="modal-title mt-2" id="duyuru3Baslik">Yarıyıl Tatili Kodlama Kampı Programı</h4>
+        </div>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img src="img/duyuru-3.jpg" class="img-fluid rounded mb-3 w-100" style="max-height: 300px; object-fit: cover" alt="Yarıyıl tatili kodlama kampı" />
+        <p>Yarıyıl tatilini verimli geçirmek isteyen öğrencilerimiz için 19–30 Ocak 2027 tarihleri arasında yoğunlaştırılmış online kodlama kampı düzenliyoruz.</p>
+        <p>Kamp süresince hafta içi her gün 2 saatlik canlı dersler yapılacak. Öğrenciler kampın sonunda kendi oyunlarını veya web sitelerini tamamlayarak "Proje Günü"nde ailelerine sunacak.</p>
+        <p>Kontenjan her grup için 12 kişi ile sınırlıdır. Kayıt için aşağıdaki formu doldurup bize ulaştırmanız yeterlidir.</p>
+
+        <h6 class="mt-4">Ekler</h6>
+        <a href="files/kayit-formu.docx" class="btn btn-outline-primary btn-sm mb-2" download>
+          <i class="fa fa-file-word"></i> Kamp Kayıt Formu (Word)
+        </a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 4 -->
+<div class="modal fade" id="duyuru4" tabindex="-1" aria-labelledby="duyuru4Baslik" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-kampanya">Kampanya</span>
+          <small class="text-muted ml-2"><i class="far fa-calendar"></i> 12.11.2026</small>
+          <h4 class="modal-title mt-2" id="duyuru4Baslik">Kardeş İndirimi: İkinci Kardeşe %40</h4>
+        </div>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img src="img/duyuru-4.jpg" class="img-fluid rounded mb-3 w-100" style="max-height: 300px; object-fit: cover" alt="Kardeş indirimi" />
+        <p>Kodlamayı aile boyu öğrenmek daha eğlenceli! Aynı aileden ikinci bir çocuğun kaydında kurs ücretine %40 indirim uyguluyoruz.</p>
+        <p>Kardeşler aynı ya da farklı kurslara kayıt olabilir. Üçüncü kardeş için indirim oranı %50'dir.</p>
+        <p>Kardeş indirimi, yılbaşı kampanyası ile birleştirilemez. Detaylı bilgi için <a href="iletisim.html">bizimle iletişime geçebilirsiniz</a>.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 5 -->
+<div class="modal fade" id="duyuru5" tabindex="-1" aria-labelledby="duyuru5Baslik" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-duyuru">Duyuru</span>
+          <small class="text-muted ml-2"><i class="far fa-calendar"></i> 05.11.2026</small>
+          <h4 class="modal-title mt-2" id="duyuru5Baslik">Yeni Kurs: Yapay Zeka Dedektifleri Başlıyor</h4>
+        </div>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img src="img/duyuru-5.jpg" class="img-fluid rounded mb-3 w-100" style="max-height: 300px; object-fit: cover" alt="Yapay Zeka Dedektifleri kursu" />
+        <p>Yapay zeka nasıl öğrenir? Bilgisayarlar resimleri nasıl tanır? Yeni kursumuz "Yapay Zeka Dedektifleri" ile çocuklarımız bu soruların cevabını oyunlar ve deneylerle keşfedecek.</p>
+        <p>10–15 yaş arası öğrencilere yönelik kurs 8 hafta sürecek. Öğrenciler basit görüntü tanıma modelleri eğitecek, sohbet robotlarının nasıl çalıştığını öğrenecek ve yapay zekanın etik kullanımını tartışacak.</p>
+        <p>İlk ders 12 Ocak 2027'de başlıyor. Ders programını aşağıdaki PDF dosyasından inceleyebilirsiniz.</p>
+
+        <h6 class="mt-4">Ekler</h6>
+        <a href="files/yapay-zeka-program.pdf" class="btn btn-outline-danger btn-sm mb-2" download>
+          <i class="fa fa-file-pdf"></i> Kurs Programı (PDF)
+        </a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+    <!-- Footer Start -->
+    <div
+      class="container-fluid bg-secondary text-white mt-5 py-5 px-sm-3 px-md-5 site-footer"
+    >
+      <div class="row pt-5">
+        <div class="col-lg-3 col-md-6 mb-5">
+          <a
+            href="index.html"
+            class="navbar-brand font-weight-bold text-primary m-0 mb-4 p-0"
+            style="font-size: 40px; line-height: 40px"
+          >
+            <i class="fa fa-code"></i>
+            <span class="text-white">KolayKod</span>
+          </a>
+          <p>
+            7–15 yaş arası çocuklar için online kodlama akademisi. Scratch'ten Python'a, robotikten yapay zekaya kadar eğlenceli ve proje tabanlı dersler.
+          </p>
+          <div class="d-flex justify-content-start mt-4">
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.youtube.com/"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.facebook.com/"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://www.linkedin.com/"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              class="btn btn-outline-primary rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="https://instagram.com/"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">İletişim</h3>
+          <div class="d-flex">
+            <h4 class="fa fa-map-marker-alt text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Adres</h5>
+              <p> Ayzma mahallesi, Kocaeli/İzmit</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <h4 class="fa fa-envelope text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">E-posta</h5>
+              <p>21kamilov.magomedkamil@gmail.com</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <h4 class="fa fa-phone-alt text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Telefon</h5>
+              <p>+90 123 4567892</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Hızlı Bağlantılar</h3>
+          <div class="d-flex flex-column justify-content-start">
+            <a class="text-white mb-2" href="index.html"
+              ><i class="fa fa-angle-right mr-2"></i>Ana Sayfa</a
+            >
+            <a class="text-white mb-2" href="hakkimizda.html"
+              ><i class="fa fa-angle-right mr-2"></i>Hakkımızda</a
+            >
+            <a class="text-white mb-2" href="misyon-vizyon.html"
+              ><i class="fa fa-angle-right mr-2"></i>Misyon-Vizyon</a
+            >
+            <a class="text-white mb-2" href="kurslarimiz.html"
+              ><i class="fa fa-angle-right mr-2"></i>Kurslarımız</a
+            >
+            <a class="text-white mb-2" href="duyurular.html"
+              ><i class="fa fa-angle-right mr-2"></i>Duyurular</a
+            >
+            <a class="text-white mb-2" href="rakamlarla.html"
+              ><i class="fa fa-angle-right mr-2"></i>Rakamlarla</a
+            >
+            <a class="text-white mb-2" href="iletisim.html"
+              ><i class="fa fa-angle-right mr-2"></i>İletişim</a>
+              <a class="text-white" href="admin/giris.html"
+              ><i class="fa fa-angle-right mr-2"></i>Yönetim Paneli</a>
+          </div>
+        </div>
+       <div class="col-lg-3 col-md-6 mb-5">
+  <div class="d-flex align-items-center mb-4">
+    <img
+      src="img/kou-logo.png"
+      alt="Kocaeli Üniversitesi logosu"
+      class="kou-logo mr-3"
+    />
+    <h3 class="text-primary m-0">Tasarımcı</h3>
+  </div>
+
+  <h5 class="text-white mb-1">Magomedkamil Kamilov</h5>
+  <p>Öğrenci No: 231307124</p>
+
+  <h5 class="text-white mb-1">Kocaeli Üniversitesi</h5>
+  <p>Teknoloji Fakültesi<br />Bilişim Sistemleri Mühendisliği</p>
+
+  <h5 class="text-white mb-1">TBL303 Web Tasarımı</h5>
+  <p class="m-0">2026–2027 Güz Dönemi Projesi</p>
+</div>
+  </div>
+      <div
+        class="container-fluid pt-5"
+        style="border-top: 1px solid rgba(23, 162, 184, 0.2) ;"
+      >
+        <p class="m-0 text-center text-white">
+          &copy;
+          <a class="text-primary font-weight-bold" href="index.html">KolayKod</a>.
+          Tüm hakları saklıdır.
+
+          <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+          Designed by
+          <a class="text-primary font-weight-bold" href="https://htmlcodex.com"
+            >HTML Codex</a
+          >
+          <br />Distributed By:
+          <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+        </p>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary p-3 back-to-top"
+      ><i class="fa fa-angle-double-up"></i
+    ></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Contact Javascript File -->
+     
+     
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

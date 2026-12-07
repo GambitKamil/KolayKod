@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Mesajlar | KolayKod Yönetim Paneli</title>
+  <script>
+    // Oturum kontrolü: giriş yapılmadıysa giriş sayfasına yönlendir
+    if (sessionStorage.getItem("kk_admin") !== "1") location.replace("giris.html");
+  </script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <link href="css/admin.css" rel="stylesheet" /> <link rel="icon" type="image/svg+xml" href="../img/favicon.svg" />
+</head>
+<body class="admin">
+  <!-- Kenar Menü Start -->
+  <aside class="admin-sidebar">
+    <a href="index.html" class="admin-logo">
+      <i class="fa fa-code"></i>
+      <span>KolayKod<small>YÖNETİM PANELİ</small></span>
+    </a>
+    <ul class="admin-menu">
+<li class="menu-baslik">Genel</li>
+<li><a href="index.html"><i class="fa fa-tachometer-alt"></i>Gösterge Paneli</a></li>
+<li class="menu-baslik">İçerik Yönetimi</li>
+<li><a href="slider.html"><i class="fa fa-images"></i>Slider Yönetimi</a></li>
+<li><a href="kurslar.html"><i class="fa fa-laptop-code"></i>Kurslar</a></li>
+<li><a href="duyurular.html"><i class="fa fa-bullhorn"></i>Duyurular</a></li>
+<li><a href="sayfalar.html"><i class="fa fa-file-alt"></i>Sayfa İçerikleri</a></li>
+<li><a href="istatistik.html"><i class="fa fa-chart-bar"></i>İstatistikler</a></li>
+<li class="menu-baslik">Gelen Kutusu</li>
+<li><a href="mesajlar.html"><i class="fa fa-envelope"></i>Mesajlar<span class="badge badge-pill badge-warning" id="rozetMesaj" style="display:none"></span></a></li>
+<li><a href="basvurular.html"><i class="fa fa-user-plus"></i>Başvurular<span class="badge badge-pill badge-warning" id="rozetBasvuru" style="display:none"></span></a></li>
+<li class="menu-baslik">Sistem</li>
+<li><a href="ayarlar.html"><i class="fa fa-cog"></i>Site Ayarları</a></li>
+    </ul>
+  </aside>
+  <div class="admin-perde"></div>
+  <!-- Kenar Menü End -->
+
+  <div class="admin-main">
+    <!-- Üst Bar Start -->
+    <header class="admin-topbar">
+      <div class="d-flex align-items-center">
+        <button class="menu-ac" aria-label="Menüyü aç"><i class="fa fa-bars"></i></button>
+        <h4>Mesajlar</h4>
+      </div>
+      <div class="d-flex align-items-center">
+        <a href="../index.html" target="_blank" class="btn btn-light btn-sm mr-3 d-none d-sm-inline-block"><i class="fa fa-external-link-alt mr-1"></i> Siteyi Görüntüle</a>
+        <div class="dropdown">
+          <a href="#" class="admin-kullanici dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <span class="avatar"><i class="fa fa-user"></i></span><span id="adminAdi">Admin</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right">
+            <a class="dropdown-item" href="ayarlar.html"><i class="fa fa-cog mr-2"></i>Ayarlar</a>
+            <a class="dropdown-item" href="../index.html" target="_blank"><i class="fa fa-globe mr-2"></i>Siteye Git</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item text-danger cikis-btn" href="#"><i class="fa fa-sign-out-alt mr-2"></i>Çıkış Yap</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Üst Bar End -->
+
+    <main class="admin-icerik">
+      <div class="admin-not mb-4"><i class="fa fa-info-circle text-primary mr-2"></i>İletişim sayfasındaki şikâyet ve öneri formundan gelen mesajlar burada listelenir. Form gönderildiğinde mesaj aynı zamanda müşteri ilişkileri temsilcisine e-posta ile iletilir.</div>
+      <div class="admin-kart">
+        <div class="d-flex flex-wrap align-items-center justify-content-between mb-3">
+          <h5 class="mb-2">Şikâyet ve Öneriler <span class="badge badge-light" id="kayitSayisi">0</span> <small class="text-muted ml-2"><span id="yeniSayisi">0</span> yeni</small></h5>
+          <div class="d-flex mb-2">
+            <select class="custom-select mr-2" id="kutuFiltre" style="max-width: 170px" aria-label="Filtre"><option value="">Tümü</option><option>Şikâyet</option><option>Öneri</option><option>Yeni</option><option>Okundu</option><option>Yanıtlandı</option></select>
+            <input type="search" class="form-control" id="kutuAra" placeholder="Ara..." style="max-width: 220px" aria-label="Ara" />
+          </div>
+        </div>
+        <div class="table-responsive"><table class="table table-hover" id="kutuTablo"></table></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/veriler.js"></script>
+  <script src="js/admin.js"></script>
+  <script>
+    var ayarlar = KK.oku("kk_ayarlar") || {};
+    var temsilci = ayarlar.temsilciEposta || "21kamilov.magomedkamil@gmail.com";
+    KK.gelenKutusu({
+      anahtar: "kk_mesajlar",
+      varsayilan: VARSAYILAN_MESAJLAR,
+      baslikAlan: "baslik",
+      filtreAlan: "tur",
+      durumlar: ["Yeni", "Okundu", "Yanıtlandı"],
+      sutunlar: [
+        { baslik: "Tür", goster: function (k) { return '<span class="rozet ' + (k.tur === "Şikâyet" ? "rozet-kampanya" : "rozet-etkinlik") + '">' + KK.esc(k.tur) + "</span>"; } },
+        { baslik: "Başlık", goster: function (k) { return KK.esc(k.baslik); } },
+        { baslik: "Gönderen", goster: function (k) { return KK.esc(k.adSoyad) + "<br><small class='text-muted'>" + KK.esc(k.eposta) + "</small>"; } },
+        { baslik: "Tarih", goster: function (k) { return "<small>" + KK.esc(k.tarih) + "</small>"; } }
+      ],
+      detay: [
+        { ad: "adSoyad", etiket: "Ad Soyad" },
+        { ad: "eposta", etiket: "E-posta" },
+        { ad: "tur", etiket: "Mesaj Türü" },
+        { ad: "tarih", etiket: "Tarih" },
+        { ad: "baslik", etiket: "Başlık" },
+        { ad: "icerik", etiket: "İçerik" }
+      ],
+      ekBilgi: function () {
+        return '<div class="admin-not mt-3"><i class="fa fa-paper-plane text-primary mr-2"></i>Bu mesaj, iletişim formu aracılığıyla müşteri ilişkileri temsilcisinin e-posta adresine (<strong>' + KK.esc(temsilci) + "</strong>) iletilmiştir.</div>";
+      }
+    });
+  </script>
+</body>
+</html>

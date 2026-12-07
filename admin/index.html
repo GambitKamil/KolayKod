@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Gösterge Paneli | KolayKod Yönetim Paneli</title>
+  <script>
+    // Oturum kontrolü: giriş yapılmadıysa giriş sayfasına yönlendir
+    if (sessionStorage.getItem("kk_admin") !== "1") location.replace("giris.html");
+  </script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <link href="css/admin.css" rel="stylesheet" /> <link rel="icon" type="image/svg+xml" href="../img/favicon.svg" />
+</head>
+<body class="admin">
+  <!-- Kenar Menü Start -->
+  <aside class="admin-sidebar">
+    <a href="index.html" class="admin-logo">
+      <i class="fa fa-code"></i>
+      <span>KolayKod<small>YÖNETİM PANELİ</small></span>
+    </a>
+    <ul class="admin-menu">
+<li class="menu-baslik">Genel</li>
+<li><a href="index.html"><i class="fa fa-tachometer-alt"></i>Gösterge Paneli</a></li>
+<li class="menu-baslik">İçerik Yönetimi</li>
+<li><a href="slider.html"><i class="fa fa-images"></i>Slider Yönetimi</a></li>
+<li><a href="kurslar.html"><i class="fa fa-laptop-code"></i>Kurslar</a></li>
+<li><a href="duyurular.html"><i class="fa fa-bullhorn"></i>Duyurular</a></li>
+<li><a href="sayfalar.html"><i class="fa fa-file-alt"></i>Sayfa İçerikleri</a></li>
+<li><a href="istatistik.html"><i class="fa fa-chart-bar"></i>İstatistikler</a></li>
+<li class="menu-baslik">Gelen Kutusu</li>
+<li><a href="mesajlar.html"><i class="fa fa-envelope"></i>Mesajlar<span class="badge badge-pill badge-warning" id="rozetMesaj" style="display:none"></span></a></li>
+<li><a href="basvurular.html"><i class="fa fa-user-plus"></i>Başvurular<span class="badge badge-pill badge-warning" id="rozetBasvuru" style="display:none"></span></a></li>
+<li class="menu-baslik">Sistem</li>
+<li><a href="ayarlar.html"><i class="fa fa-cog"></i>Site Ayarları</a></li>
+    </ul>
+  </aside>
+  <div class="admin-perde"></div>
+  <!-- Kenar Menü End -->
+
+  <div class="admin-main">
+    <!-- Üst Bar Start -->
+    <header class="admin-topbar">
+      <div class="d-flex align-items-center">
+        <button class="menu-ac" aria-label="Menüyü aç"><i class="fa fa-bars"></i></button>
+        <h4>Gösterge Paneli</h4>
+      </div>
+      <div class="d-flex align-items-center">
+        <a href="../index.html" target="_blank" class="btn btn-light btn-sm mr-3 d-none d-sm-inline-block"><i class="fa fa-external-link-alt mr-1"></i> Siteyi Görüntüle</a>
+        <div class="dropdown">
+          <a href="#" class="admin-kullanici dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <span class="avatar"><i class="fa fa-user"></i></span><span id="adminAdi">Admin</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right">
+            <a class="dropdown-item" href="ayarlar.html"><i class="fa fa-cog mr-2"></i>Ayarlar</a>
+            <a class="dropdown-item" href="../index.html" target="_blank"><i class="fa fa-globe mr-2"></i>Siteye Git</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item text-danger cikis-btn" href="#"><i class="fa fa-sign-out-alt mr-2"></i>Çıkış Yap</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Üst Bar End -->
+
+    <main class="admin-icerik">
+      <div class="admin-not mb-4"><i class="fa fa-hand-sparkles text-primary mr-2"></i>Hoş geldiniz! Bu panelden sitedeki slider, kurs, duyuru, sayfa ve istatistik içeriklerini yönetebilir; iletişim formundan gelen mesajları ve kayıt başvurularını takip edebilirsiniz.</div>
+
+      <div class="row">
+        <div class="col-sm-6 col-xl-3 mb-4">
+          <a href="kurslar.html" class="ozet-kart"><div class="ozet-ikon ikon-turkuaz"><i class="fa fa-laptop-code"></i></div><div><h3 id="sayiKurs">0</h3><small>Kurs</small></div></a>
+        </div>
+        <div class="col-sm-6 col-xl-3 mb-4">
+          <a href="duyurular.html" class="ozet-kart"><div class="ozet-ikon ikon-sari"><i class="fa fa-bullhorn"></i></div><div><h3 id="sayiDuyuru">0</h3><small>Duyuru</small></div></a>
+        </div>
+        <div class="col-sm-6 col-xl-3 mb-4">
+          <a href="mesajlar.html" class="ozet-kart"><div class="ozet-ikon ikon-mercan"><i class="fa fa-envelope"></i></div><div><h3 id="sayiMesaj">0</h3><small>Yeni Mesaj</small></div></a>
+        </div>
+        <div class="col-sm-6 col-xl-3 mb-4">
+          <a href="basvurular.html" class="ozet-kart"><div class="ozet-ikon ikon-mor"><i class="fa fa-user-plus"></i></div><div><h3 id="sayiBasvuru">0</h3><small>Yeni Başvuru</small></div></a>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-8 mb-4">
+          <div class="admin-kart">
+            <h5>Yıllara Göre Öğrenci Sayısı</h5>
+            <div class="admin-grafik"><canvas id="dashYillar"></canvas></div>
+          </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+          <div class="admin-kart">
+            <h5>Duyuru Kategorileri</h5>
+            <div class="admin-grafik"><canvas id="dashKategori"></canvas></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-6 mb-4">
+          <div class="admin-kart">
+            <div class="d-flex justify-content-between align-items-center mb-3"><h5 class="m-0">Son Mesajlar</h5><a href="mesajlar.html" class="btn btn-sm btn-light">Tümü</a></div>
+            <div class="table-responsive"><table class="table table-sm mb-0" id="dashMesajlar"></table></div>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="admin-kart">
+            <div class="d-flex justify-content-between align-items-center mb-3"><h5 class="m-0">Son Başvurular</h5><a href="basvurular.html" class="btn btn-sm btn-light">Tümü</a></div>
+            <div class="table-responsive"><table class="table table-sm mb-0" id="dashBasvurular"></table></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/veriler.js"></script>
+  <script src="js/admin.js"></script>
+  <script>
+    var kurslar = KK.oku("kk_kurslar", VARSAYILAN_KURSLAR);
+    var duyurular = KK.oku("kk_duyurular", VARSAYILAN_DUYURULAR);
+    var mesajlar = KK.oku("kk_mesajlar", VARSAYILAN_MESAJLAR);
+    var basvurular = KK.oku("kk_basvurular", VARSAYILAN_BASVURULAR);
+    var istatistik = KK.oku("kk_istatistik", VARSAYILAN_ISTATISTIK);
+
+    function yeniSay(l) { return l.filter(function (x) { return x.durum === "Yeni"; }).length; }
+    $("#sayiKurs").text(kurslar.length);
+    $("#sayiDuyuru").text(duyurular.length);
+    $("#sayiMesaj").text(yeniSay(mesajlar));
+    $("#sayiBasvuru").text(yeniSay(basvurular));
+    KK.menuRozetGuncelle();
+
+    Chart.defaults.font.family = "'Nunito', sans-serif";
+    Chart.defaults.maintainAspectRatio = false;
+    new Chart(document.getElementById("dashYillar"), {
+      type: "bar",
+      data: { labels: istatistik.yillar.etiket, datasets: [{ label: "Öğrenci", data: istatistik.yillar.deger, backgroundColor: "#17a2b8", borderRadius: 8, maxBarThickness: 50 }] },
+      options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+    });
+
+    var kategoriler = {};
+    duyurular.forEach(function (d) { kategoriler[d.kategori] = (kategoriler[d.kategori] || 0) + 1; });
+    var renkler = { Kampanya: "#ffc107", Etkinlik: "#6f42c1", Duyuru: "#17a2b8" };
+    new Chart(document.getElementById("dashKategori"), {
+      type: "doughnut",
+      data: {
+        labels: Object.keys(kategoriler),
+        datasets: [{ data: Object.values(kategoriler), backgroundColor: Object.keys(kategoriler).map(function (k) { return renkler[k] || "#20c997"; }) }]
+      },
+      options: { cutout: "60%", plugins: { legend: { position: "bottom" } } }
+    });
+
+    function rozet(d) {
+      var s = d === "Yeni" ? "rozet-yeni" : d === "Okundu" || d === "Arandı" ? "rozet-okundu" : "rozet-yanit";
+      return '<span class="rozet ' + s + '">' + KK.esc(d) + "</span>";
+    }
+    var mh = "<thead><tr><th>Başlık</th><th>Gönderen</th><th>Durum</th></tr></thead><tbody>";
+    mesajlar.slice(0, 5).forEach(function (m) {
+      mh += "<tr><td>" + KK.esc(m.baslik) + "</td><td>" + KK.esc(m.adSoyad) + "</td><td>" + rozet(m.durum) + "</td></tr>";
+    });
+    if (!mesajlar.length) mh += '<tr><td colspan="3" class="text-muted">Henüz mesaj yok.</td></tr>';
+    $("#dashMesajlar").html(mh + "</tbody>");
+
+    var bh = "<thead><tr><th>Öğrenci</th><th>Kurs</th><th>Durum</th></tr></thead><tbody>";
+    basvurular.slice(0, 5).forEach(function (b) {
+      bh += "<tr><td>" + KK.esc(b.ogrenciAd) + "</td><td>" + KK.esc(b.kurs) + "</td><td>" + rozet(b.durum) + "</td></tr>";
+    });
+    if (!basvurular.length) bh += '<tr><td colspan="3" class="text-muted">Henüz başvuru yok.</td></tr>';
+    $("#dashBasvurular").html(bh + "</tbody>");
+  </script>
+</body>
+</html>

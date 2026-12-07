@@ -1,0 +1,227 @@
+/* ==========================================================
+   KolayKod Yönetim Paneli - admin.css
+   ========================================================== */
+body.admin {
+  background: #f2f6f9;
+  font-family: "Nunito", sans-serif;
+  color: #4a5560;
+}
+.admin h1, .admin h2, .admin h3, .admin h4, .admin h5, .admin h6 {
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  color: #00394f;
+}
+
+/* ---------- Kenar menü ---------- */
+.admin-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 250px;
+  background: #00394f;
+  color: #fff;
+  z-index: 1040;
+  overflow-y: auto;
+  transition: transform 0.3s;
+}
+.admin-logo {
+  display: flex;
+  align-items: center;
+  padding: 22px 24px;
+  font-size: 22px;
+  font-weight: 800;
+  color: #fff !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.admin-logo i { color: #17a2b8; margin-right: 10px; }
+.admin-logo small { display: block; font-size: 11px; font-weight: 600; color: #8fc9d3; letter-spacing: 1px; }
+.admin-menu { list-style: none; padding: 15px 12px; margin: 0; }
+.admin-menu li a {
+  display: flex;
+  align-items: center;
+  padding: 11px 14px;
+  margin-bottom: 4px;
+  border-radius: 10px;
+  color: #c9dde3;
+  text-decoration: none !important;
+  font-weight: 600;
+  transition: 0.2s;
+}
+.admin-menu li a i { width: 26px; font-size: 16px; }
+.admin-menu li a:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.admin-menu li a.active { background: #17a2b8; color: #fff; }
+.admin-menu .menu-baslik {
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #6fa5b1;
+  padding: 14px 14px 6px;
+}
+.admin-menu .badge { margin-left: auto; }
+
+/* ---------- Üst bar ---------- */
+.admin-main { margin-left: 250px; min-height: 100vh; transition: margin 0.3s; }
+.admin-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 14px 28px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+.admin-topbar h4 { margin: 0; font-size: 20px; }
+.admin-topbar .menu-ac { display: none; border: none; background: none; font-size: 22px; color: #00394f; margin-right: 12px; }
+.admin-kullanici {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  color: #00394f;
+}
+.admin-kullanici .avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e3f6f9;
+  color: #17a2b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+}
+.admin-icerik { padding: 28px; }
+
+/* ---------- Kartlar ---------- */
+.admin-kart {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  height: 100%;
+}
+.admin-kart > h5 { margin-bottom: 18px; }
+.ozet-kart {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+  color: inherit !important;
+  text-decoration: none !important;
+}
+.ozet-kart:hover { transform: translateY(-4px); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08); }
+.ozet-ikon {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-right: 16px;
+}
+.ozet-kart h3 { margin: 0; font-size: 26px; }
+.ozet-kart small { color: #8a96a0; font-weight: 600; }
+.ikon-turkuaz { background: #e3f6f9; color: #17a2b8; }
+.ikon-sari { background: #fff4d6; color: #e0a800; }
+.ikon-mor { background: #efe8fb; color: #6f42c1; }
+.ikon-mercan { background: #ffe8e8; color: #e55353; }
+
+/* ---------- Form ve tablo ---------- */
+.admin label { font-weight: 700; color: #00394f; font-size: 14px; }
+.admin .form-control, .admin .custom-select { border-radius: 8px; }
+.admin .form-control:focus, .admin .custom-select:focus {
+  border-color: #17a2b8;
+  box-shadow: 0 0 0 0.2rem rgba(23, 162, 184, 0.2);
+}
+.admin .table th {
+  border-top: none;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8a96a0;
+  white-space: nowrap;
+}
+.admin .table td { vertical-align: middle; }
+.tablo-gorsel { width: 64px; height: 44px; object-fit: cover; border-radius: 6px; }
+.islem-btn { width: 32px; height: 32px; padding: 0; border-radius: 8px; }
+.mevcut-dosyalar { font-size: 13px; margin-top: 6px; }
+.mevcut-dosyalar span { display: inline-block; margin: 2px 8px 2px 0; }
+.dosya-link { display: inline-block; margin: 2px 6px 2px 0; font-size: 13px; white-space: nowrap; }
+.duzenleniyor { outline: 2px solid #ffc107; outline-offset: 4px; border-radius: 14px; }
+.satir-yeni { font-weight: 700; }
+.satir-yeni td:first-child { border-left: 4px solid #17a2b8; }
+.bos-durum { text-align: center; color: #9aa5ae; padding: 40px 0; }
+.bos-durum i { font-size: 40px; display: block; margin-bottom: 10px; }
+.admin-not {
+  background: #e3f6f9;
+  border-left: 4px solid #17a2b8;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+}
+
+/* Rozetler */
+.rozet { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 700; }
+.rozet-kampanya { background: #ffc107; color: #00394f; }
+.rozet-etkinlik { background: #6f42c1; color: #fff; }
+.rozet-duyuru { background: #17a2b8; color: #fff; }
+.rozet-yeni { background: #17a2b8; color: #fff; }
+.rozet-okundu { background: #e9ecef; color: #555; }
+.rozet-yanit { background: #28a745; color: #fff; }
+.rozet-aktif { background: #d4f5df; color: #1c7c3a; }
+.rozet-pasif { background: #f1f1f1; color: #888; }
+
+/* Bildirimler */
+.bildirim-kutu { position: fixed; right: 20px; bottom: 20px; z-index: 2000; width: 320px; }
+.bildirim-kutu .alert { box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12); animation: bildirimGir 0.3s; }
+@keyframes bildirimGir { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: none; } }
+
+/* Grafik */
+.admin-grafik { position: relative; height: 280px; }
+.mini-grafik { position: relative; height: 170px; }
+
+/* ---------- Giriş sayfası ---------- */
+.giris-sayfa {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #00394f 0%, #17a2b8 100%);
+  padding: 20px;
+}
+.giris-kart {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 40px 36px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+.giris-logo { font-size: 30px; font-weight: 800; color: #00394f; text-align: center; }
+.giris-logo i { color: #17a2b8; }
+
+/* ---------- Mobil ---------- */
+.admin-perde { display: none; }
+@media (max-width: 991.98px) {
+  .admin-sidebar { transform: translateX(-100%); }
+  .admin-main { margin-left: 0; }
+  .admin-topbar .menu-ac { display: inline-block; }
+  body.menu-acik .admin-sidebar { transform: none; }
+  body.menu-acik .admin-perde {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1035;
+  }
+  .admin-icerik { padding: 18px; }
+  .admin-topbar { padding: 12px 18px; }
+}

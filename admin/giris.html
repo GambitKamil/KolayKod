@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Giriş | KolayKod Yönetim Paneli</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <link href="css/admin.css" rel="stylesheet" /> <link rel="icon" type="image/svg+xml" href="../img/favicon.svg" />
+</head>
+<body class="admin">
+  <div class="giris-sayfa">
+    <div class="giris-kart">
+      <div class="giris-logo mb-1"><i class="fa fa-code"></i> KolayKod</div>
+      <p class="text-center text-muted mb-4">Yönetim Paneli Girişi</p>
+
+      <div id="girisHata" class="alert alert-danger d-none"><i class="fa fa-exclamation-circle mr-2"></i>Kullanıcı adı veya şifre hatalı.</div>
+
+      <form id="girisForm" novalidate>
+        <div class="form-group">
+          <label for="kullanici">Kullanıcı Adı</label>
+          <div class="input-group">
+            <div class="input-group-prepend"><span class="input-group-text"><i class="fa fa-user"></i></span></div>
+            <input type="text" class="form-control" id="kullanici" autocomplete="username" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="sifre">Şifre</label>
+          <div class="input-group">
+            <div class="input-group-prepend"><span class="input-group-text"><i class="fa fa-lock"></i></span></div>
+            <input type="password" class="form-control" id="sifre" autocomplete="current-password" required />
+            <div class="input-group-append">
+              <button class="btn btn-outline-secondary" type="button" id="sifreGoster" aria-label="Şifreyi göster"><i class="fa fa-eye"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="custom-control custom-checkbox mb-3">
+          <input type="checkbox" class="custom-control-input" id="beniHatirla" />
+          <label class="custom-control-label" for="beniHatirla" style="font-weight:600">Beni hatırla</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block py-2"><i class="fa fa-sign-in-alt mr-2"></i>Giriş Yap</button>
+      </form>
+
+      <div class="admin-not mt-4">
+        <strong>Demo hesap:</strong> kullanıcı adı <code>admin</code>, şifre <code>kolaykod2026</code>
+      </div>
+      <p class="text-center mt-3 mb-0"><a href="../index.html"><i class="fa fa-arrow-left mr-1"></i> Siteye dön</a></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script>
+    // Sunucu olmadığı için giriş kontrolü tarayıcıda yapılır (demo amaçlı)
+    var KULLANICI = "admin";
+    var SIFRE = "kolaykod2026";
+
+    if (sessionStorage.getItem("kk_admin") === "1") location.replace("index.html");
+    $("#kullanici").val(localStorage.getItem("kk_hatirla") || "");
+
+    $("#sifreGoster").on("click", function () {
+      var alan = $("#sifre");
+      var gizli = alan.attr("type") === "password";
+      alan.attr("type", gizli ? "text" : "password");
+      $(this).find("i").toggleClass("fa-eye fa-eye-slash");
+    });
+
+    $("#girisForm").on("submit", function (e) {
+      e.preventDefault();
+      var k = $.trim($("#kullanici").val());
+      var s = $("#sifre").val();
+      if (k === KULLANICI && s === SIFRE) {
+        sessionStorage.setItem("kk_admin", "1");
+        sessionStorage.setItem("kk_admin_ad", "Admin");
+        if ($("#beniHatirla").is(":checked")) localStorage.setItem("kk_hatirla", k);
+        else localStorage.removeItem("kk_hatirla");
+        location.href = "index.html";
+      } else {
+        $("#girisHata").removeClass("d-none");
+        $(".giris-kart").addClass("animate-salla");
+      }
+    });
+  </script>
+</body>
+</html>

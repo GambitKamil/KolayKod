@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Sayfa İçerikleri | KolayKod Yönetim Paneli</title>
+  <script>
+    // Oturum kontrolü: giriş yapılmadıysa giriş sayfasına yönlendir
+    if (sessionStorage.getItem("kk_admin") !== "1") location.replace("giris.html");
+  </script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <link href="css/admin.css" rel="stylesheet" /> <link rel="icon" type="image/svg+xml" href="../img/favicon.svg" />
+</head>
+<body class="admin">
+  <!-- Kenar Menü Start -->
+  <aside class="admin-sidebar">
+    <a href="index.html" class="admin-logo">
+      <i class="fa fa-code"></i>
+      <span>KolayKod<small>YÖNETİM PANELİ</small></span>
+    </a>
+    <ul class="admin-menu">
+<li class="menu-baslik">Genel</li>
+<li><a href="index.html"><i class="fa fa-tachometer-alt"></i>Gösterge Paneli</a></li>
+<li class="menu-baslik">İçerik Yönetimi</li>
+<li><a href="slider.html"><i class="fa fa-images"></i>Slider Yönetimi</a></li>
+<li><a href="kurslar.html"><i class="fa fa-laptop-code"></i>Kurslar</a></li>
+<li><a href="duyurular.html"><i class="fa fa-bullhorn"></i>Duyurular</a></li>
+<li><a href="sayfalar.html"><i class="fa fa-file-alt"></i>Sayfa İçerikleri</a></li>
+<li><a href="istatistik.html"><i class="fa fa-chart-bar"></i>İstatistikler</a></li>
+<li class="menu-baslik">Gelen Kutusu</li>
+<li><a href="mesajlar.html"><i class="fa fa-envelope"></i>Mesajlar<span class="badge badge-pill badge-warning" id="rozetMesaj" style="display:none"></span></a></li>
+<li><a href="basvurular.html"><i class="fa fa-user-plus"></i>Başvurular<span class="badge badge-pill badge-warning" id="rozetBasvuru" style="display:none"></span></a></li>
+<li class="menu-baslik">Sistem</li>
+<li><a href="ayarlar.html"><i class="fa fa-cog"></i>Site Ayarları</a></li>
+    </ul>
+  </aside>
+  <div class="admin-perde"></div>
+  <!-- Kenar Menü End -->
+
+  <div class="admin-main">
+    <!-- Üst Bar Start -->
+    <header class="admin-topbar">
+      <div class="d-flex align-items-center">
+        <button class="menu-ac" aria-label="Menüyü aç"><i class="fa fa-bars"></i></button>
+        <h4>Sayfa İçerikleri</h4>
+      </div>
+      <div class="d-flex align-items-center">
+        <a href="../index.html" target="_blank" class="btn btn-light btn-sm mr-3 d-none d-sm-inline-block"><i class="fa fa-external-link-alt mr-1"></i> Siteyi Görüntüle</a>
+        <div class="dropdown">
+          <a href="#" class="admin-kullanici dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            <span class="avatar"><i class="fa fa-user"></i></span><span id="adminAdi">Admin</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-right">
+            <a class="dropdown-item" href="ayarlar.html"><i class="fa fa-cog mr-2"></i>Ayarlar</a>
+            <a class="dropdown-item" href="../index.html" target="_blank"><i class="fa fa-globe mr-2"></i>Siteye Git</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item text-danger cikis-btn" href="#"><i class="fa fa-sign-out-alt mr-2"></i>Çıkış Yap</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Üst Bar End -->
+
+    <main class="admin-icerik">
+      <div class="admin-not mb-4"><i class="fa fa-info-circle text-primary mr-2"></i>Hakkımızda, Misyon-Vizyon ve Birimlerimiz sayfalarındaki metinleri buradan güncelleyebilirsiniz.</div>
+      <div class="admin-kart">
+        <div class="d-flex justify-content-between flex-wrap"><h5>Kurumsal Sayfalar</h5><small class="text-muted">Son güncelleme: <span id="sonGuncelleme">—</span></small></div>
+        <form id="tekForm"></form>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/veriler.js"></script>
+  <script src="js/admin.js"></script>
+  <script>
+    KK.tekKayit({
+      anahtar: "kk_sayfalar",
+      varsayilan: {
+        hakkimizdaBaslik: "Çocuklar İçin Kodlamayı Kolaylaştırıyoruz",
+        hakkimizdaMetin: "KolayKod, 2022 yılında Kocaeli'de bir grup yazılım mühendisi ve öğretmen tarafından kuruldu. Amacımız, Türkiye'nin her yerindeki çocukların kaliteli kodlama eğitimine evden, güvenli ve eğlenceli bir şekilde ulaşabilmesini sağlamak.",
+        misyon: "7–15 yaş arası her çocuğun, yaşadığı yerden bağımsız olarak kaliteli kodlama eğitimine ulaşabilmesini sağlamak; algoritmik düşünme, problem çözme ve yaratıcılık becerilerini eğlenceli ve proje tabanlı derslerle geliştirmek.",
+        vizyon: "2030 yılına kadar Türkiye'nin 81 ilinde 50.000 çocuğa ulaşarak, çocuklar için online kodlama eğitiminde ülkenin en güvenilir ve en çok tercih edilen akademisi olmak.",
+        degerler: "Merak, Eğlence, Güvenlik, Fırsat Eşitliği, İş Birliği, Sürekli Gelişim",
+        egitimBirimi: "Eğitim Birimi, KolayKod'daki tüm canlı derslerin planlanmasından ve yürütülmesinden sorumludur.",
+        mufredatBirimi: "Müfredat Birimi, KolayKod'da okutulan tüm kursların içeriklerini hazırlar ve geliştirir.",
+        destekBirimi: "Veli & Öğrenci Destek Birimi, kayıt sürecinden kurs sonuna kadar ailelerimizin ve öğrencilerimizin tüm sorularına yanıt verir."
+      },
+      alanlar: [
+        { grup: "Hakkımızda", ikon: "fa-info-circle", ad: "hakkimizdaBaslik", etiket: "Başlık", zorunlu: true },
+        { ad: "hakkimizdaMetin", etiket: "Metin", tip: "textarea", satir: 5, zorunlu: true },
+        { grup: "Misyon & Vizyon", ikon: "fa-bullseye", ad: "misyon", etiket: "Misyonumuz", tip: "textarea", satir: 4, zorunlu: true, genislik: "col-md-6" },
+        { ad: "vizyon", etiket: "Vizyonumuz", tip: "textarea", satir: 4, zorunlu: true, genislik: "col-md-6" },
+        { ad: "degerler", etiket: "Değerlerimiz (virgülle ayırın)" },
+        { grup: "Birimlerimiz", ikon: "fa-sitemap", ad: "egitimBirimi", etiket: "Eğitim Birimi", tip: "textarea", satir: 3 },
+        { ad: "mufredatBirimi", etiket: "Müfredat Birimi", tip: "textarea", satir: 3 },
+        { ad: "destekBirimi", etiket: "Veli & Öğrenci Destek", tip: "textarea", satir: 3 }
+      ]
+    });
+  </script>
+</body>
+</html>
